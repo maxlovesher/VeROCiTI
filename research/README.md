@@ -76,7 +76,7 @@ Options:
 
 | Block | Research question | What runs |
 |---|---|---|
-| Table I | RQ1 | Single ambulance at low / medium / high demand (120 / 200 / 280 veh/h per entry). B0 vs B1 vs P. |
+| Table I | RQ1 | Single ambulance at low / medium / high demand (120 / 200 / 280 vehicles kept in the network). B0 vs B1 vs P. |
 | Scenarios | RQ1–RQ3 | Nine scenarios at medium demand, listed below. |
 | Ablation | RQ2 | P with one component removed at a time: `P-flush`, `P-reroute`, `P-gateway`, `P-plausibility`, `P-margin`, `P-lookahead`, `P-priority`, `P-fuzzy`. `P-fuzzy` swaps the associator for B1's fuzzy matcher. |
 | RQ4 | RQ4 | OCR error rate 0/5/10/20% × camera coverage 100/50/25%, B1 vs P. |
@@ -135,8 +135,9 @@ scenario.
   - Cause: P abstains on uncertain reads (missed-match rate 58% vs 19%), and the bounded
     look-ahead then holds back the corridor.
   - Removing the bound (`P-lookahead`) brings P to 100 s, but with more wasted priority.
-- **RQ4 shows the same pattern.** At 100% camera coverage P ≈ B1 up to 10% OCR error. At 50% or
-  25% coverage, or 20% error, P is 5–21 s slower.
+- **RQ4 shows the same pattern.** P ≈ B1 at 100% coverage up to 10% OCR error, and at 50% coverage
+  with perfect reads. Once cameras are sparse and reads are noisy, P is 5–22 s slower. At 25%
+  coverage it is 8 s slower even with perfect OCR.
 - **Bottom line:** P buys zero false grants by accepting lower recall.
 
 **Ablation**, removing one component at a time:
