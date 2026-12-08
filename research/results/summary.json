@@ -1,0 +1,6256 @@
+{
+ "generated": "2026-12-08T02:06:22",
+ "seeds": 10,
+ "grid": {
+  "rows": 4,
+  "cols": 4,
+  "link_m": 200.0
+ },
+ "demand": {
+  "low": 120,
+  "medium": 200,
+  "high": 280
+ },
+ "thresholds": {
+  "tau": 0.4,
+  "delta": 0.35
+ },
+ "summary": {
+  "ablation|blocked|medium|P|None|None": {
+   "emergency_mean_s": [
+    94.1,
+    9.085397319019375,
+    10
+   ],
+   "ordinary_delay_s": [
+    64.47842621870396,
+    2.5096004442082664,
+    10
+   ],
+   "qmax_veh": [
+    19.7,
+    0.6749485577105528,
+    10
+   ],
+   "throughput_vph": [
+    1552.8,
+    277.44100473994666,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    21.3,
+    18.944656238633627,
+    10
+   ],
+   "perception": {
+    "other_reads": 3746,
+    "target_reads": 50,
+    "target_accepted": 39,
+    "target_unreadable": 4,
+    "audit_ok": 10,
+    "audit_records": 89,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 6,
+    "target_abstain": 1
+   },
+   "per_mission": {
+    "A": [
+     94.1,
+     9.085397319019375,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|blocked|medium|P-flush|None|None": {
+   "emergency_mean_s": [
+    94.1,
+    9.085397319019375,
+    10
+   ],
+   "ordinary_delay_s": [
+    64.47842621870396,
+    2.5096004442082664,
+    10
+   ],
+   "qmax_veh": [
+    19.7,
+    0.6749485577105528,
+    10
+   ],
+   "throughput_vph": [
+    1552.8,
+    277.44100473994666,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    21.3,
+    18.944656238633627,
+    10
+   ],
+   "perception": {
+    "other_reads": 3746,
+    "target_reads": 50,
+    "target_accepted": 39,
+    "target_unreadable": 4,
+    "audit_ok": 10,
+    "audit_records": 89,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 6,
+    "target_abstain": 1
+   },
+   "per_mission": {
+    "A": [
+     94.1,
+     9.085397319019375,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|blocked|medium|P-fuzzy|None|None": {
+   "emergency_mean_s": [
+    91.8,
+    10.411532067856296,
+    10
+   ],
+   "ordinary_delay_s": [
+    64.80229314389747,
+    2.5394492311600767,
+    10
+   ],
+   "qmax_veh": [
+    19.6,
+    0.699205898780101,
+    10
+   ],
+   "throughput_vph": [
+    1530.4,
+    270.73693669111515,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    10.2,
+    12.899612397277679,
+    10
+   ],
+   "perception": {
+    "other_reads": 3697,
+    "target_reads": 50,
+    "target_accepted": 44,
+    "target_unreadable": 5,
+    "audit_ok": 10,
+    "audit_records": 94,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 1
+   },
+   "per_mission": {
+    "A": [
+     91.8,
+     10.411532067856296,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|blocked|medium|P-gateway|None|None": {
+   "emergency_mean_s": [
+    90.6,
+    10.637460014287036,
+    10
+   ],
+   "ordinary_delay_s": [
+    63.17114542112052,
+    2.1146891483559678,
+    10
+   ],
+   "qmax_veh": [
+    19.3,
+    0.48304589153964794,
+    10
+   ],
+   "throughput_vph": [
+    1526.8,
+    296.5043750848281,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.9,
+    0.7378647873726218,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    29.1,
+    25.06192331007339,
+    10
+   ],
+   "perception": {
+    "other_reads": 3569,
+    "target_reads": 50,
+    "target_accepted": 33,
+    "target_unreadable": 9,
+    "audit_ok": 10,
+    "audit_records": 83,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 6,
+    "target_abstain": 2
+   },
+   "per_mission": {
+    "A": [
+     90.6,
+     10.637460014287036,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|blocked|medium|P-lookahead|None|None": {
+   "emergency_mean_s": [
+    94.1,
+    9.085397319019375,
+    10
+   ],
+   "ordinary_delay_s": [
+    64.47842621870396,
+    2.5096004442082664,
+    10
+   ],
+   "qmax_veh": [
+    19.7,
+    0.6749485577105528,
+    10
+   ],
+   "throughput_vph": [
+    1552.8,
+    277.44100473994666,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    21.3,
+    18.944656238633627,
+    10
+   ],
+   "perception": {
+    "other_reads": 3746,
+    "target_reads": 50,
+    "target_accepted": 39,
+    "target_unreadable": 4,
+    "audit_ok": 10,
+    "audit_records": 89,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 6,
+    "target_abstain": 1
+   },
+   "per_mission": {
+    "A": [
+     94.1,
+     9.085397319019375,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|blocked|medium|P-margin|None|None": {
+   "emergency_mean_s": [
+    94.1,
+    9.085397319019375,
+    10
+   ],
+   "ordinary_delay_s": [
+    64.47842621870396,
+    2.5096004442082664,
+    10
+   ],
+   "qmax_veh": [
+    19.7,
+    0.6749485577105528,
+    10
+   ],
+   "throughput_vph": [
+    1552.8,
+    277.44100473994666,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    21.3,
+    18.944656238633627,
+    10
+   ],
+   "perception": {
+    "other_reads": 3746,
+    "target_reads": 50,
+    "target_accepted": 39,
+    "target_unreadable": 4,
+    "audit_ok": 10,
+    "audit_records": 89,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 6,
+    "target_abstain": 1
+   },
+   "per_mission": {
+    "A": [
+     94.1,
+     9.085397319019375,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|blocked|medium|P-plausibility|None|None": {
+   "emergency_mean_s": [
+    94.1,
+    9.085397319019375,
+    10
+   ],
+   "ordinary_delay_s": [
+    64.47842621870396,
+    2.5096004442082664,
+    10
+   ],
+   "qmax_veh": [
+    19.7,
+    0.6749485577105528,
+    10
+   ],
+   "throughput_vph": [
+    1552.8,
+    277.44100473994666,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    21.3,
+    18.944656238633627,
+    10
+   ],
+   "perception": {
+    "other_reads": 3746,
+    "target_reads": 50,
+    "target_accepted": 39,
+    "target_unreadable": 4,
+    "audit_ok": 10,
+    "audit_records": 89,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 6,
+    "target_abstain": 1
+   },
+   "per_mission": {
+    "A": [
+     94.1,
+     9.085397319019375,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|blocked|medium|P-priority|None|None": {
+   "emergency_mean_s": [
+    94.1,
+    9.085397319019375,
+    10
+   ],
+   "ordinary_delay_s": [
+    64.47842621870396,
+    2.5096004442082664,
+    10
+   ],
+   "qmax_veh": [
+    19.7,
+    0.6749485577105528,
+    10
+   ],
+   "throughput_vph": [
+    1552.8,
+    277.44100473994666,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    21.3,
+    18.944656238633627,
+    10
+   ],
+   "perception": {
+    "other_reads": 3746,
+    "target_reads": 50,
+    "target_accepted": 39,
+    "target_unreadable": 4,
+    "audit_ok": 10,
+    "audit_records": 89,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 6,
+    "target_abstain": 1
+   },
+   "per_mission": {
+    "A": [
+     94.1,
+     9.085397319019375,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|blocked|medium|P-reroute|None|None": {
+   "emergency_mean_s": [
+    94.1,
+    9.085397319019375,
+    10
+   ],
+   "ordinary_delay_s": [
+    64.47842621870396,
+    2.5096004442082664,
+    10
+   ],
+   "qmax_veh": [
+    19.7,
+    0.6749485577105528,
+    10
+   ],
+   "throughput_vph": [
+    1552.8,
+    277.44100473994666,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    21.3,
+    18.944656238633627,
+    10
+   ],
+   "perception": {
+    "other_reads": 3746,
+    "target_reads": 50,
+    "target_accepted": 39,
+    "target_unreadable": 4,
+    "audit_ok": 10,
+    "audit_records": 89,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 6,
+    "target_abstain": 1
+   },
+   "per_mission": {
+    "A": [
+     94.1,
+     9.085397319019375,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|degraded|medium|P|None|None": {
+   "emergency_mean_s": [
+    114.4,
+    15.88989895779356,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.89559985304172,
+    1.773892808965146,
+    10
+   ],
+   "qmax_veh": [
+    13.1,
+    0.8755950357709131,
+    10
+   ],
+   "throughput_vph": [
+    4203.6,
+    49.40355362836879,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    66.0,
+    12.649110640673518,
+    10
+   ],
+   "perception": {
+    "other_reads": 2274,
+    "target_reads": 26,
+    "target_unreadable": 7,
+    "target_accepted": 8,
+    "audit_ok": 10,
+    "audit_records": 58,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 7,
+    "target_abstain": 4
+   },
+   "per_mission": {
+    "A": [
+     114.4,
+     15.88989895779356,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|degraded|medium|P-flush|None|None": {
+   "emergency_mean_s": [
+    114.4,
+    15.88989895779356,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.89559985304172,
+    1.773892808965146,
+    10
+   ],
+   "qmax_veh": [
+    13.1,
+    0.8755950357709131,
+    10
+   ],
+   "throughput_vph": [
+    4203.6,
+    49.40355362836879,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    66.0,
+    12.649110640673518,
+    10
+   ],
+   "perception": {
+    "other_reads": 2274,
+    "target_reads": 26,
+    "target_unreadable": 7,
+    "target_accepted": 8,
+    "audit_ok": 10,
+    "audit_records": 58,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 7,
+    "target_abstain": 4
+   },
+   "per_mission": {
+    "A": [
+     114.4,
+     15.88989895779356,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|degraded|medium|P-fuzzy|None|None": {
+   "emergency_mean_s": [
+    106.1,
+    17.47665109033574,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.6999913052692,
+    1.9664248783167255,
+    10
+   ],
+   "qmax_veh": [
+    13.2,
+    1.1352924243950935,
+    10
+   ],
+   "throughput_vph": [
+    4211.2,
+    55.355015832151814,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    56.7,
+    20.854256160314133,
+    10
+   ],
+   "perception": {
+    "other_reads": 2108,
+    "target_reads": 26,
+    "target_unreadable": 9,
+    "target_accepted": 14,
+    "audit_ok": 10,
+    "audit_records": 64,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 3,
+    "flush_claims": 3
+   },
+   "per_mission": {
+    "A": [
+     106.1,
+     17.47665109033574,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|degraded|medium|P-gateway|None|None": {
+   "emergency_mean_s": [
+    112.5,
+    17.4052993207369,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.15131414388368,
+    1.1556906786585117,
+    10
+   ],
+   "qmax_veh": [
+    13.3,
+    1.0593499054713802,
+    10
+   ],
+   "throughput_vph": [
+    4240.8,
+    38.86386496477158,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    1.2,
+    0.6324555320336759,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    69.0,
+    13.564659966250536,
+    10
+   ],
+   "perception": {
+    "other_reads": 2263,
+    "target_reads": 26,
+    "target_unreadable": 9,
+    "audit_ok": 10,
+    "audit_records": 58,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "target_abstain": 4,
+    "target_accepted": 8
+   },
+   "per_mission": {
+    "A": [
+     112.5,
+     17.4052993207369,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|degraded|medium|P-lookahead|None|None": {
+   "emergency_mean_s": [
+    99.6,
+    9.465727652959385,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.73687600308898,
+    1.4966330606480365,
+    10
+   ],
+   "qmax_veh": [
+    13.3,
+    0.9486832980505138,
+    10
+   ],
+   "throughput_vph": [
+    4226.4,
+    60.34567093006755,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    73.8,
+    19.14157778240864,
+    10
+   ],
+   "perception": {
+    "other_reads": 1972,
+    "target_reads": 26,
+    "target_unreadable": 6,
+    "audit_ok": 10,
+    "audit_records": 59,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 7,
+    "target_accepted": 9,
+    "flush_claims": 4,
+    "target_abstain": 4
+   },
+   "per_mission": {
+    "A": [
+     99.6,
+     9.465727652959385,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|degraded|medium|P-margin|None|None": {
+   "emergency_mean_s": [
+    114.2,
+    16.239868636578723,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.88571603309721,
+    1.7839133379698922,
+    10
+   ],
+   "qmax_veh": [
+    13.2,
+    0.9189365834726815,
+    10
+   ],
+   "throughput_vph": [
+    4205.6,
+    48.192207761098565,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    64.2,
+    18.011107683871085,
+    10
+   ],
+   "perception": {
+    "other_reads": 2271,
+    "target_reads": 26,
+    "target_unreadable": 7,
+    "target_accepted": 9,
+    "audit_ok": 10,
+    "audit_records": 59,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 7,
+    "target_abstain": 3
+   },
+   "per_mission": {
+    "A": [
+     114.2,
+     16.239868636578723,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|degraded|medium|P-plausibility|None|None": {
+   "emergency_mean_s": [
+    114.4,
+    15.88989895779356,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.89559985304172,
+    1.773892808965146,
+    10
+   ],
+   "qmax_veh": [
+    13.1,
+    0.8755950357709131,
+    10
+   ],
+   "throughput_vph": [
+    4203.6,
+    49.40355362836879,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    66.0,
+    12.649110640673518,
+    10
+   ],
+   "perception": {
+    "other_reads": 2274,
+    "target_reads": 26,
+    "target_unreadable": 7,
+    "target_accepted": 8,
+    "audit_ok": 10,
+    "audit_records": 58,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 7,
+    "target_abstain": 4
+   },
+   "per_mission": {
+    "A": [
+     114.4,
+     15.88989895779356,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|degraded|medium|P-priority|None|None": {
+   "emergency_mean_s": [
+    114.4,
+    15.88989895779356,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.89559985304172,
+    1.773892808965146,
+    10
+   ],
+   "qmax_veh": [
+    13.1,
+    0.8755950357709131,
+    10
+   ],
+   "throughput_vph": [
+    4203.6,
+    49.40355362836879,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    66.0,
+    12.649110640673518,
+    10
+   ],
+   "perception": {
+    "other_reads": 2274,
+    "target_reads": 26,
+    "target_unreadable": 7,
+    "target_accepted": 8,
+    "audit_ok": 10,
+    "audit_records": 58,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 7,
+    "target_abstain": 4
+   },
+   "per_mission": {
+    "A": [
+     114.4,
+     15.88989895779356,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|degraded|medium|P-reroute|None|None": {
+   "emergency_mean_s": [
+    114.4,
+    15.88989895779356,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.89559985304172,
+    1.773892808965146,
+    10
+   ],
+   "qmax_veh": [
+    13.1,
+    0.8755950357709131,
+    10
+   ],
+   "throughput_vph": [
+    4203.6,
+    49.40355362836879,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    66.0,
+    12.649110640673518,
+    10
+   ],
+   "perception": {
+    "other_reads": 2274,
+    "target_reads": 26,
+    "target_unreadable": 7,
+    "target_accepted": 8,
+    "audit_ok": 10,
+    "audit_records": 58,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 7,
+    "target_abstain": 4
+   },
+   "per_mission": {
+    "A": [
+     114.4,
+     15.88989895779356,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|lookalike_active|medium|P|None|None": {
+   "emergency_mean_s": [
+    97.0,
+    12.39175353029407,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.31225850718579,
+    1.9508815419936059,
+    10
+   ],
+   "qmax_veh": [
+    13.6,
+    1.6465452046971292,
+    10
+   ],
+   "throughput_vph": [
+    4237.2,
+    72.64036221152963,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.8,
+    16.625281952496323,
+    10
+   ],
+   "perception": {
+    "other_reads": 4656,
+    "target_reads": 50,
+    "target_accepted": 34,
+    "target_abstain": 4,
+    "target_unreadable": 7,
+    "audit_ok": 10,
+    "audit_records": 84,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "flush_claims": 4
+   },
+   "per_mission": {
+    "A": [
+     97.0,
+     12.39175353029407,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|lookalike_active|medium|P-flush|None|None": {
+   "emergency_mean_s": [
+    97.0,
+    12.39175353029407,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.45778238581198,
+    1.7887974802311797,
+    10
+   ],
+   "qmax_veh": [
+    13.7,
+    1.4944341180973262,
+    10
+   ],
+   "throughput_vph": [
+    4227.6,
+    56.89600649918723,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.8,
+    16.625281952496323,
+    10
+   ],
+   "perception": {
+    "other_reads": 4653,
+    "target_reads": 50,
+    "target_accepted": 34,
+    "target_abstain": 4,
+    "target_unreadable": 7,
+    "audit_ok": 10,
+    "audit_records": 84,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5
+   },
+   "per_mission": {
+    "A": [
+     97.0,
+     12.39175353029407,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|lookalike_active|medium|P-fuzzy|None|None": {
+   "emergency_mean_s": [
+    96.0,
+    12.657891697365017,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.37157117416827,
+    2.011941891066367,
+    10
+   ],
+   "qmax_veh": [
+    13.6,
+    1.6465452046971292,
+    10
+   ],
+   "throughput_vph": [
+    4233.6,
+    76.52915203444444,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    13.2,
+    16.685322891691367,
+    10
+   ],
+   "perception": {
+    "other_reads": 4620,
+    "target_reads": 50,
+    "target_accepted": 41,
+    "false_accepts": 19,
+    "target_unreadable": 6,
+    "audit_ok": 10,
+    "audit_records": 110,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 3,
+    "flush_claims": 4
+   },
+   "per_mission": {
+    "A": [
+     96.0,
+     12.657891697365017,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|lookalike_active|medium|P-gateway|None|None": {
+   "emergency_mean_s": [
+    95.9,
+    11.415875885021798,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.64024615867739,
+    2.0596463230502255,
+    10
+   ],
+   "qmax_veh": [
+    13.2,
+    1.5491933384829668,
+    10
+   ],
+   "throughput_vph": [
+    4226.4,
+    60.168651860139484,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    1.3,
+    0.9486832980505138,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    31.2,
+    29.939939879699157,
+    10
+   ],
+   "perception": {
+    "other_reads": 4595,
+    "target_reads": 50,
+    "target_accepted": 34,
+    "audit_ok": 10,
+    "audit_records": 84,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 8,
+    "target_unreadable": 6,
+    "target_abstain": 2,
+    "flush_claims": 3
+   },
+   "per_mission": {
+    "A": [
+     95.9,
+     11.415875885021798,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|lookalike_active|medium|P-lookahead|None|None": {
+   "emergency_mean_s": [
+    97.0,
+    12.39175353029407,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.31225850718579,
+    1.9508815419936059,
+    10
+   ],
+   "qmax_veh": [
+    13.6,
+    1.6465452046971292,
+    10
+   ],
+   "throughput_vph": [
+    4237.2,
+    72.64036221152963,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.8,
+    16.625281952496323,
+    10
+   ],
+   "perception": {
+    "other_reads": 4656,
+    "target_reads": 50,
+    "target_accepted": 34,
+    "target_abstain": 4,
+    "target_unreadable": 7,
+    "audit_ok": 10,
+    "audit_records": 84,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "flush_claims": 4
+   },
+   "per_mission": {
+    "A": [
+     97.0,
+     12.39175353029407,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|lookalike_active|medium|P-margin|None|None": {
+   "emergency_mean_s": [
+    97.7,
+    12.338287293353698,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.33030865946932,
+    1.9817811970964447,
+    10
+   ],
+   "qmax_veh": [
+    13.9,
+    1.5951314818673865,
+    10
+   ],
+   "throughput_vph": [
+    4236.0,
+    73.49074015744357,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    24.9,
+    19.237983262286097,
+    10
+   ],
+   "perception": {
+    "other_reads": 4687,
+    "target_reads": 50,
+    "target_accepted": 36,
+    "target_unreadable": 7,
+    "audit_ok": 10,
+    "audit_records": 87,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 6,
+    "false_accepts": 1,
+    "flush_claims": 4,
+    "target_abstain": 1
+   },
+   "per_mission": {
+    "A": [
+     97.7,
+     12.338287293353698,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|lookalike_active|medium|P-plausibility|None|None": {
+   "emergency_mean_s": [
+    97.0,
+    12.39175353029407,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.31225850718579,
+    1.9508815419936059,
+    10
+   ],
+   "qmax_veh": [
+    13.6,
+    1.6465452046971292,
+    10
+   ],
+   "throughput_vph": [
+    4237.2,
+    72.64036221152963,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.8,
+    16.625281952496323,
+    10
+   ],
+   "perception": {
+    "other_reads": 4656,
+    "target_reads": 50,
+    "target_accepted": 34,
+    "target_abstain": 4,
+    "target_unreadable": 7,
+    "audit_ok": 10,
+    "audit_records": 85,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "flush_claims": 4,
+    "false_accepts": 1
+   },
+   "per_mission": {
+    "A": [
+     97.0,
+     12.39175353029407,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|lookalike_active|medium|P-priority|None|None": {
+   "emergency_mean_s": [
+    97.0,
+    12.39175353029407,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.31225850718579,
+    1.9508815419936059,
+    10
+   ],
+   "qmax_veh": [
+    13.6,
+    1.6465452046971292,
+    10
+   ],
+   "throughput_vph": [
+    4237.2,
+    72.64036221152963,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.8,
+    16.625281952496323,
+    10
+   ],
+   "perception": {
+    "other_reads": 4656,
+    "target_reads": 50,
+    "target_accepted": 34,
+    "target_abstain": 4,
+    "target_unreadable": 7,
+    "audit_ok": 10,
+    "audit_records": 84,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "flush_claims": 4
+   },
+   "per_mission": {
+    "A": [
+     97.0,
+     12.39175353029407,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|lookalike_active|medium|P-reroute|None|None": {
+   "emergency_mean_s": [
+    97.0,
+    12.39175353029407,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.31225850718579,
+    1.9508815419936059,
+    10
+   ],
+   "qmax_veh": [
+    13.6,
+    1.6465452046971292,
+    10
+   ],
+   "throughput_vph": [
+    4237.2,
+    72.64036221152963,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.8,
+    16.625281952496323,
+    10
+   ],
+   "perception": {
+    "other_reads": 4656,
+    "target_reads": 50,
+    "target_accepted": 34,
+    "target_abstain": 4,
+    "target_unreadable": 7,
+    "audit_ok": 10,
+    "audit_records": 84,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "flush_claims": 4
+   },
+   "per_mission": {
+    "A": [
+     97.0,
+     12.39175353029407,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|single|medium|P|None|None": {
+   "emergency_mean_s": [
+    96.5,
+    12.82575533838066,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.85549665726793,
+    1.426419708671439,
+    10
+   ],
+   "qmax_veh": [
+    13.3,
+    1.2516655570345725,
+    10
+   ],
+   "throughput_vph": [
+    4235.2,
+    61.09518984520977,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.2,
+    22.812277396174192,
+    10
+   ],
+   "perception": {
+    "other_reads": 4621,
+    "target_reads": 50,
+    "target_accepted": 38,
+    "audit_ok": 10,
+    "audit_records": 88,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "target_abstain": 1,
+    "target_unreadable": 6,
+    "flush_claims": 5
+   },
+   "per_mission": {
+    "A": [
+     96.5,
+     12.82575533838066,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|single|medium|P-flush|None|None": {
+   "emergency_mean_s": [
+    97.1,
+    12.73184982632139,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.96947985057874,
+    1.4837576714313228,
+    10
+   ],
+   "qmax_veh": [
+    13.3,
+    1.2516655570345725,
+    10
+   ],
+   "throughput_vph": [
+    4234.4,
+    58.5210313572062,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.8,
+    23.28948260481542,
+    10
+   ],
+   "perception": {
+    "other_reads": 4662,
+    "target_reads": 50,
+    "target_accepted": 37,
+    "audit_ok": 10,
+    "audit_records": 87,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 6,
+    "target_abstain": 1,
+    "target_unreadable": 6
+   },
+   "per_mission": {
+    "A": [
+     97.1,
+     12.73184982632139,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|single|medium|P-fuzzy|None|None": {
+   "emergency_mean_s": [
+    95.6,
+    13.048627003124377,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.84740675587804,
+    0.9948681234394341,
+    10
+   ],
+   "qmax_veh": [
+    13.2,
+    1.398411797560202,
+    10
+   ],
+   "throughput_vph": [
+    4240.8,
+    51.18333061977633,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    20.4,
+    20.337158110217857,
+    10
+   ],
+   "perception": {
+    "other_reads": 4578,
+    "target_reads": 50,
+    "target_accepted": 40,
+    "audit_ok": 10,
+    "audit_records": 90,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_unreadable": 8,
+    "flush_claims": 5,
+    "target_reject": 2
+   },
+   "per_mission": {
+    "A": [
+     95.6,
+     13.048627003124377,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|single|medium|P-gateway|None|None": {
+   "emergency_mean_s": [
+    91.9,
+    7.8662429264406635,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.54098073549663,
+    1.425854488081971,
+    10
+   ],
+   "qmax_veh": [
+    13.2,
+    0.9189365834726815,
+    10
+   ],
+   "throughput_vph": [
+    4244.8,
+    58.23477388029328,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    1,
+    0.6666666666666666,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    24.9,
+    24.65968369626829,
+    10
+   ],
+   "perception": {
+    "other_reads": 4376,
+    "target_reads": 50,
+    "target_accepted": 37,
+    "audit_ok": 10,
+    "audit_records": 87,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 4,
+    "target_abstain": 2,
+    "target_unreadable": 7,
+    "flush_claims": 4
+   },
+   "per_mission": {
+    "A": [
+     91.9,
+     7.8662429264406635,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|single|medium|P-lookahead|None|None": {
+   "emergency_mean_s": [
+    93.7,
+    8.83238988672438,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.92977594537093,
+    1.4844170958073002,
+    10
+   ],
+   "qmax_veh": [
+    13.1,
+    1.1005049346146119,
+    10
+   ],
+   "throughput_vph": [
+    4240.4,
+    57.61018428484093,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    24.6,
+    21.577766334817884,
+    10
+   ],
+   "perception": {
+    "other_reads": 4501,
+    "target_reads": 50,
+    "target_accepted": 38,
+    "audit_ok": 10,
+    "audit_records": 88,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "target_abstain": 1,
+    "target_unreadable": 6,
+    "flush_claims": 5
+   },
+   "per_mission": {
+    "A": [
+     93.7,
+     8.83238988672438,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|single|medium|P-margin|None|None": {
+   "emergency_mean_s": [
+    96.5,
+    12.82575533838066,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.85549665726793,
+    1.426419708671439,
+    10
+   ],
+   "qmax_veh": [
+    13.3,
+    1.2516655570345725,
+    10
+   ],
+   "throughput_vph": [
+    4235.2,
+    61.09518984520977,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.2,
+    22.812277396174192,
+    10
+   ],
+   "perception": {
+    "other_reads": 4621,
+    "target_reads": 50,
+    "target_accepted": 38,
+    "audit_ok": 10,
+    "audit_records": 88,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "target_abstain": 1,
+    "target_unreadable": 6,
+    "flush_claims": 5
+   },
+   "per_mission": {
+    "A": [
+     96.5,
+     12.82575533838066,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|single|medium|P-plausibility|None|None": {
+   "emergency_mean_s": [
+    96.5,
+    12.82575533838066,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.85549665726793,
+    1.426419708671439,
+    10
+   ],
+   "qmax_veh": [
+    13.3,
+    1.2516655570345725,
+    10
+   ],
+   "throughput_vph": [
+    4235.2,
+    61.09518984520977,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.2,
+    22.812277396174192,
+    10
+   ],
+   "perception": {
+    "other_reads": 4621,
+    "target_reads": 50,
+    "target_accepted": 38,
+    "audit_ok": 10,
+    "audit_records": 88,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "target_abstain": 1,
+    "target_unreadable": 6,
+    "flush_claims": 5
+   },
+   "per_mission": {
+    "A": [
+     96.5,
+     12.82575533838066,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|single|medium|P-priority|None|None": {
+   "emergency_mean_s": [
+    96.5,
+    12.82575533838066,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.85549665726793,
+    1.426419708671439,
+    10
+   ],
+   "qmax_veh": [
+    13.3,
+    1.2516655570345725,
+    10
+   ],
+   "throughput_vph": [
+    4235.2,
+    61.09518984520977,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.2,
+    22.812277396174192,
+    10
+   ],
+   "perception": {
+    "other_reads": 4621,
+    "target_reads": 50,
+    "target_accepted": 38,
+    "audit_ok": 10,
+    "audit_records": 88,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "target_abstain": 1,
+    "target_unreadable": 6,
+    "flush_claims": 5
+   },
+   "per_mission": {
+    "A": [
+     96.5,
+     12.82575533838066,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|single|medium|P-reroute|None|None": {
+   "emergency_mean_s": [
+    96.5,
+    12.82575533838066,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.85549665726793,
+    1.426419708671439,
+    10
+   ],
+   "qmax_veh": [
+    13.3,
+    1.2516655570345725,
+    10
+   ],
+   "throughput_vph": [
+    4235.2,
+    61.09518984520977,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.2,
+    22.812277396174192,
+    10
+   ],
+   "perception": {
+    "other_reads": 4621,
+    "target_reads": 50,
+    "target_accepted": 38,
+    "audit_ok": 10,
+    "audit_records": 88,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "target_abstain": 1,
+    "target_unreadable": 6,
+    "flush_claims": 5
+   },
+   "per_mission": {
+    "A": [
+     96.5,
+     12.82575533838066,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|two_conflicting|medium|P|None|None": {
+   "emergency_mean_s": [
+    93.6,
+    5.6950270704653665,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.13232506428014,
+    2.4950679527174304,
+    10
+   ],
+   "qmax_veh": [
+    12.8,
+    0.6324555320336759,
+    10
+   ],
+   "throughput_vph": [
+    4232.0,
+    96.33275663033837,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    35.1,
+    22.273302404448245,
+    10
+   ],
+   "perception": {
+    "other_reads": 4733,
+    "target_reads": 90,
+    "target_accepted": 57,
+    "target_reject": 14,
+    "target_unreadable": 17,
+    "audit_ok": 10,
+    "audit_records": 157,
+    "missions_closed": 20,
+    "missions_unresolved": 0,
+    "target_abstain": 2,
+    "flush_claims": 21
+   },
+   "per_mission": {
+    "A": [
+     103.2,
+     11.390054140930733,
+     10
+    ],
+    "B": [
+     84.0,
+     4.546060565661952,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|two_conflicting|medium|P-flush|None|None": {
+   "emergency_mean_s": [
+    94.1,
+    5.660781257427675,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.9992468717278,
+    2.535266813095132,
+    10
+   ],
+   "qmax_veh": [
+    12.9,
+    0.7378647873726218,
+    10
+   ],
+   "throughput_vph": [
+    4232.0,
+    86.08006608836786,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    34.2,
+    22.94340863951998,
+    10
+   ],
+   "perception": {
+    "other_reads": 4769,
+    "target_reads": 90,
+    "target_accepted": 59,
+    "target_reject": 14,
+    "target_unreadable": 16,
+    "audit_ok": 10,
+    "audit_records": 159,
+    "missions_closed": 20,
+    "missions_unresolved": 0,
+    "target_abstain": 1
+   },
+   "per_mission": {
+    "A": [
+     104.2,
+     11.32156251485535,
+     10
+    ],
+    "B": [
+     84.0,
+     4.546060565661952,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|two_conflicting|medium|P-fuzzy|None|None": {
+   "emergency_mean_s": [
+    93.4,
+    5.026595932305149,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.77258691467377,
+    2.7008568413508147,
+    10
+   ],
+   "qmax_veh": [
+    13,
+    0.816496580927726,
+    10
+   ],
+   "throughput_vph": [
+    4246.0,
+    95.65214756257872,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.5,
+    18.506755523321747,
+    10
+   ],
+   "perception": {
+    "other_reads": 4755,
+    "target_reads": 90,
+    "target_accepted": 69,
+    "target_reject": 4,
+    "target_unreadable": 17,
+    "audit_ok": 10,
+    "audit_records": 169,
+    "missions_closed": 20,
+    "missions_unresolved": 0,
+    "flush_claims": 21
+   },
+   "per_mission": {
+    "A": [
+     102.8,
+     10.411532067856296,
+     10
+    ],
+    "B": [
+     84.0,
+     4.546060565661952,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|two_conflicting|medium|P-gateway|None|None": {
+   "emergency_mean_s": [
+    89.75,
+    6.49893153611508,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.86089416365253,
+    0.7677406505506325,
+    10
+   ],
+   "qmax_veh": [
+    13,
+    1.247219128924647,
+    10
+   ],
+   "throughput_vph": [
+    4232.4,
+    47.94255822219846,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    1.7,
+    0.48304589153964794,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    27.9,
+    24.12674864129023,
+    10
+   ],
+   "perception": {
+    "other_reads": 4567,
+    "target_reads": 90,
+    "target_accepted": 70,
+    "audit_ok": 10,
+    "audit_records": 170,
+    "missions_closed": 20,
+    "missions_unresolved": 0,
+    "target_reject": 10,
+    "target_unreadable": 10,
+    "flush_claims": 14
+   },
+   "per_mission": {
+    "A": [
+     99.6,
+     8.694826047713663,
+     10
+    ],
+    "B": [
+     79.9,
+     7.781031065639337,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|two_conflicting|medium|P-lookahead|None|None": {
+   "emergency_mean_s": [
+    93.45,
+    5.387485498820391,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.09373989139992,
+    2.495485569826061,
+    10
+   ],
+   "qmax_veh": [
+    12.9,
+    0.5676462121975467,
+    10
+   ],
+   "throughput_vph": [
+    4229.2,
+    97.37989753765632,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    35.1,
+    22.273302404448245,
+    10
+   ],
+   "perception": {
+    "other_reads": 4722,
+    "target_reads": 90,
+    "target_accepted": 58,
+    "target_reject": 13,
+    "target_unreadable": 17,
+    "audit_ok": 10,
+    "audit_records": 158,
+    "missions_closed": 20,
+    "missions_unresolved": 0,
+    "target_abstain": 2,
+    "flush_claims": 21
+   },
+   "per_mission": {
+    "A": [
+     102.9,
+     10.928555866780082,
+     10
+    ],
+    "B": [
+     84.0,
+     4.546060565661952,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|two_conflicting|medium|P-margin|None|None": {
+   "emergency_mean_s": [
+    93.6,
+    5.6950270704653665,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.13232506428014,
+    2.4950679527174304,
+    10
+   ],
+   "qmax_veh": [
+    12.8,
+    0.6324555320336759,
+    10
+   ],
+   "throughput_vph": [
+    4232.0,
+    96.33275663033837,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    35.1,
+    22.273302404448245,
+    10
+   ],
+   "perception": {
+    "other_reads": 4733,
+    "target_reads": 90,
+    "target_accepted": 58,
+    "target_reject": 14,
+    "target_unreadable": 17,
+    "audit_ok": 10,
+    "audit_records": 158,
+    "missions_closed": 20,
+    "missions_unresolved": 0,
+    "target_abstain": 1,
+    "flush_claims": 21
+   },
+   "per_mission": {
+    "A": [
+     103.2,
+     11.390054140930733,
+     10
+    ],
+    "B": [
+     84.0,
+     4.546060565661952,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|two_conflicting|medium|P-plausibility|None|None": {
+   "emergency_mean_s": [
+    93.6,
+    5.6950270704653665,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.13232506428014,
+    2.4950679527174304,
+    10
+   ],
+   "qmax_veh": [
+    12.8,
+    0.6324555320336759,
+    10
+   ],
+   "throughput_vph": [
+    4232.0,
+    96.33275663033837,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    35.1,
+    22.273302404448245,
+    10
+   ],
+   "perception": {
+    "other_reads": 4733,
+    "target_reads": 90,
+    "target_accepted": 57,
+    "target_reject": 14,
+    "target_unreadable": 17,
+    "audit_ok": 10,
+    "audit_records": 157,
+    "missions_closed": 20,
+    "missions_unresolved": 0,
+    "target_abstain": 2,
+    "flush_claims": 21
+   },
+   "per_mission": {
+    "A": [
+     103.2,
+     11.390054140930733,
+     10
+    ],
+    "B": [
+     84.0,
+     4.546060565661952,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|two_conflicting|medium|P-priority|None|None": {
+   "emergency_mean_s": [
+    93.6,
+    5.6950270704653665,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.13232506428014,
+    2.4950679527174304,
+    10
+   ],
+   "qmax_veh": [
+    12.8,
+    0.6324555320336759,
+    10
+   ],
+   "throughput_vph": [
+    4232.0,
+    96.33275663033837,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    35.1,
+    22.273302404448245,
+    10
+   ],
+   "perception": {
+    "other_reads": 4733,
+    "target_reads": 90,
+    "target_accepted": 57,
+    "target_reject": 14,
+    "target_unreadable": 17,
+    "audit_ok": 10,
+    "audit_records": 157,
+    "missions_closed": 20,
+    "missions_unresolved": 0,
+    "target_abstain": 2,
+    "flush_claims": 21
+   },
+   "per_mission": {
+    "A": [
+     103.2,
+     11.390054140930733,
+     10
+    ],
+    "B": [
+     84.0,
+     4.546060565661952,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "ablation|two_conflicting|medium|P-reroute|None|None": {
+   "emergency_mean_s": [
+    93.6,
+    5.6950270704653665,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.13232506428014,
+    2.4950679527174304,
+    10
+   ],
+   "qmax_veh": [
+    12.8,
+    0.6324555320336759,
+    10
+   ],
+   "throughput_vph": [
+    4232.0,
+    96.33275663033837,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    35.1,
+    22.273302404448245,
+    10
+   ],
+   "perception": {
+    "other_reads": 4733,
+    "target_reads": 90,
+    "target_accepted": 57,
+    "target_reject": 14,
+    "target_unreadable": 17,
+    "audit_ok": 10,
+    "audit_records": 157,
+    "missions_closed": 20,
+    "missions_unresolved": 0,
+    "target_abstain": 2,
+    "flush_claims": 21
+   },
+   "per_mission": {
+    "A": [
+     103.2,
+     11.390054140930733,
+     10
+    ],
+    "B": [
+     84.0,
+     4.546060565661952,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|B1|0.0|0.25": {
+   "emergency_mean_s": [
+    99.1,
+    5.97122730730924,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.82405336065406,
+    1.7564726812659757,
+    10
+   ],
+   "qmax_veh": [
+    13.4,
+    1.0749676997731399,
+    10
+   ],
+   "throughput_vph": [
+    4234.0,
+    76.55353972511294,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.1,
+    0.31622776601683794,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    74.7,
+    21.46858169511903,
+    10
+   ],
+   "perception": {
+    "other_reads": 14223,
+    "target_reads": 13,
+    "target_accepted": 13
+   },
+   "per_mission": {
+    "A": [
+     99.1,
+     5.97122730730924,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|B1|0.0|0.5": {
+   "emergency_mean_s": [
+    98.6,
+    6.2574400161372346,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.72045409393006,
+    1.9186413133346616,
+    10
+   ],
+   "qmax_veh": [
+    13.7,
+    1.2516655570345725,
+    10
+   ],
+   "throughput_vph": [
+    4242.4,
+    77.40686159651625,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.1,
+    0.31622776601683794,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    57.9,
+    13.34541119636259,
+    10
+   ],
+   "perception": {
+    "other_reads": 28097,
+    "target_reads": 23,
+    "target_accepted": 22,
+    "target_unreadable": 1
+   },
+   "per_mission": {
+    "A": [
+     98.6,
+     6.2574400161372346,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|B1|0.0|1.0": {
+   "emergency_mean_s": [
+    96.7,
+    7.775317071062475,
+    10
+   ],
+   "ordinary_delay_s": [
+    71.93593074096744,
+    1.701871864290749,
+    10
+   ],
+   "qmax_veh": [
+    12.9,
+    1.66332999331662,
+    10
+   ],
+   "throughput_vph": [
+    4250.4,
+    59.604623236046976,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.2,
+    0.4216370213557839,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    6.6,
+    11.558546621439913,
+    10
+   ],
+   "perception": {
+    "other_reads": 56056,
+    "target_reads": 50,
+    "target_accepted": 45,
+    "target_unreadable": 5
+   },
+   "per_mission": {
+    "A": [
+     96.7,
+     7.775317071062475,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|B1|0.05|0.25": {
+   "emergency_mean_s": [
+    99.7,
+    5.207899981971833,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.71546947164862,
+    1.712973820460613,
+    10
+   ],
+   "qmax_veh": [
+    13.4,
+    1.0749676997731399,
+    10
+   ],
+   "throughput_vph": [
+    4232.8,
+    66.52785548592075,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.1,
+    0.31622776601683794,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    79.5,
+    17.621010186706094,
+    10
+   ],
+   "perception": {
+    "other_reads": 14229,
+    "target_reads": 13,
+    "target_accepted": 11,
+    "target_unreadable": 1,
+    "target_reject": 1
+   },
+   "per_mission": {
+    "A": [
+     99.7,
+     5.207899981971833,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|B1|0.05|0.5": {
+   "emergency_mean_s": [
+    98.7,
+    6.325433669805661,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.30513115326454,
+    1.6464066750472752,
+    10
+   ],
+   "qmax_veh": [
+    13.8,
+    1.2292725943057183,
+    10
+   ],
+   "throughput_vph": [
+    4223.2,
+    76.21723339682875,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.1,
+    0.31622776601683794,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    64.5,
+    19.60867155112758,
+    10
+   ],
+   "perception": {
+    "other_reads": 28106,
+    "target_reads": 23,
+    "target_accepted": 20,
+    "target_reject": 2,
+    "target_unreadable": 1
+   },
+   "per_mission": {
+    "A": [
+     98.7,
+     6.325433669805661,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|B1|0.05|1.0": {
+   "emergency_mean_s": [
+    97.4,
+    8.208396784864739,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.55411247937246,
+    1.9678904577935656,
+    10
+   ],
+   "qmax_veh": [
+    13.2,
+    1.4757295747452437,
+    10
+   ],
+   "throughput_vph": [
+    4227.2,
+    74.78086505101274,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.2,
+    0.4216370213557839,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    19.5,
+    28.574464124459098,
+    10
+   ],
+   "perception": {
+    "other_reads": 55783,
+    "target_reads": 50,
+    "target_accepted": 40,
+    "target_unreadable": 8,
+    "target_reject": 2
+   },
+   "per_mission": {
+    "A": [
+     97.4,
+     8.208396784864739,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|B1|0.1|0.25": {
+   "emergency_mean_s": [
+    99.7,
+    5.207899981971833,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.68149852187803,
+    1.2391791367273435,
+    10
+   ],
+   "qmax_veh": [
+    13.3,
+    1.0593499054713802,
+    10
+   ],
+   "throughput_vph": [
+    4234.0,
+    62.48911016240261,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.1,
+    0.31622776601683794,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    82.5,
+    17.621010186706094,
+    10
+   ],
+   "perception": {
+    "other_reads": 14182,
+    "target_reads": 13,
+    "target_accepted": 7,
+    "target_unreadable": 3,
+    "target_reject": 3
+   },
+   "per_mission": {
+    "A": [
+     99.7,
+     5.207899981971833,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|B1|0.1|0.5": {
+   "emergency_mean_s": [
+    98.9,
+    6.1544924874255695,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.19292319378476,
+    1.610826250837143,
+    10
+   ],
+   "qmax_veh": [
+    13.6,
+    1.1737877907772674,
+    10
+   ],
+   "throughput_vph": [
+    4226.0,
+    73.42418614537794,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.1,
+    0.31622776601683794,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    69.6,
+    20.6300751331642,
+    10
+   ],
+   "perception": {
+    "other_reads": 28024,
+    "target_reads": 23,
+    "target_reject": 5,
+    "target_accepted": 17,
+    "target_unreadable": 1
+   },
+   "per_mission": {
+    "A": [
+     98.9,
+     6.1544924874255695,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|B1|0.1|1.0": {
+   "emergency_mean_s": [
+    97.3,
+    7.334090869963972,
+    10
+   ],
+   "ordinary_delay_s": [
+    71.65459158086661,
+    1.366485843661984,
+    10
+   ],
+   "qmax_veh": [
+    12.1,
+    1.1972189997378648,
+    10
+   ],
+   "throughput_vph": [
+    4275.6,
+    47.86833794668223,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.2,
+    0.4216370213557839,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    20.4,
+    22.7508241608958,
+    10
+   ],
+   "perception": {
+    "other_reads": 56011,
+    "target_reads": 50,
+    "target_unreadable": 5,
+    "target_accepted": 36,
+    "target_reject": 9
+   },
+   "per_mission": {
+    "A": [
+     97.3,
+     7.334090869963972,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|B1|0.2|0.25": {
+   "emergency_mean_s": [
+    99.6,
+    6.769211344183473,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.00349224638477,
+    1.5975627102677645,
+    10
+   ],
+   "qmax_veh": [
+    13.5,
+    1.1785113019775793,
+    10
+   ],
+   "throughput_vph": [
+    4225.6,
+    76.03975568375036,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.1,
+    0.31622776601683794,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    83.4,
+    15.861904047118681,
+    10
+   ],
+   "perception": {
+    "other_reads": 14160,
+    "target_reads": 13,
+    "target_accepted": 5,
+    "target_reject": 7,
+    "target_unreadable": 1
+   },
+   "per_mission": {
+    "A": [
+     99.6,
+     6.769211344183473,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|B1|0.2|0.5": {
+   "emergency_mean_s": [
+    99.6,
+    5.146735750831676,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.62383709049129,
+    1.7898017706073606,
+    10
+   ],
+   "qmax_veh": [
+    12.7,
+    0.6749485577105528,
+    10
+   ],
+   "throughput_vph": [
+    4225.6,
+    69.84936172459511,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.1,
+    0.31622776601683794,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    76.8,
+    21.73476477903545,
+    10
+   ],
+   "perception": {
+    "other_reads": 28042,
+    "target_reads": 23,
+    "target_accepted": 11,
+    "target_reject": 8,
+    "target_unreadable": 4
+   },
+   "per_mission": {
+    "A": [
+     99.6,
+     5.146735750831676,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|B1|0.2|1.0": {
+   "emergency_mean_s": [
+    95.6,
+    8.113089560840693,
+    10
+   ],
+   "ordinary_delay_s": [
+    71.90445106215073,
+    1.0729460616378108,
+    10
+   ],
+   "qmax_veh": [
+    12.4,
+    1.3498971154211057,
+    10
+   ],
+   "throughput_vph": [
+    4256.8,
+    58.56961669671401,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.1,
+    0.31622776601683794,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    40.8,
+    23.246505113672463,
+    10
+   ],
+   "perception": {
+    "other_reads": 56088,
+    "target_reads": 50,
+    "target_reject": 21,
+    "target_accepted": 25,
+    "target_unreadable": 4
+   },
+   "per_mission": {
+    "A": [
+     95.6,
+     8.113089560840693,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|P|0.0|0.25": {
+   "emergency_mean_s": [
+    107.2,
+    15.127605377072884,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.94363262344223,
+    1.6628753154250724,
+    10
+   ],
+   "qmax_veh": [
+    13.3,
+    1.4944341180973262,
+    10
+   ],
+   "throughput_vph": [
+    4236.8,
+    55.770960185386805,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    67.5,
+    13.946325680981353,
+    10
+   ],
+   "perception": {
+    "other_reads": 1256,
+    "audit_ok": 10,
+    "audit_records": 61,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reads": 12,
+    "target_accepted": 11,
+    "flush_claims": 2,
+    "target_unreadable": 1
+   },
+   "per_mission": {
+    "A": [
+     107.2,
+     15.127605377072884,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|P|0.0|0.5": {
+   "emergency_mean_s": [
+    98.9,
+    12.196994165230493,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.31281625354104,
+    1.732390334209755,
+    10
+   ],
+   "qmax_veh": [
+    12.8,
+    1.8737959096740262,
+    10
+   ],
+   "throughput_vph": [
+    4218.8,
+    59.57031326275045,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    49.2,
+    27.93564031841762,
+    10
+   ],
+   "perception": {
+    "other_reads": 2342,
+    "target_reads": 26,
+    "target_accepted": 25,
+    "audit_ok": 10,
+    "audit_records": 75,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_unreadable": 1,
+    "flush_claims": 3
+   },
+   "per_mission": {
+    "A": [
+     98.9,
+     12.196994165230493,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|P|0.0|1.0": {
+   "emergency_mean_s": [
+    95.5,
+    13.006408676751114,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.29957262859936,
+    0.9927225842425361,
+    10
+   ],
+   "qmax_veh": [
+    12.7,
+    1.1595018087284057,
+    10
+   ],
+   "throughput_vph": [
+    4240.4,
+    52.711373430113625,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    8.1,
+    10.49285471165974,
+    10
+   ],
+   "perception": {
+    "other_reads": 4583,
+    "target_reads": 50,
+    "target_accepted": 42,
+    "audit_ok": 10,
+    "audit_records": 92,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_unreadable": 8,
+    "flush_claims": 5
+   },
+   "per_mission": {
+    "A": [
+     95.5,
+     13.006408676751114,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|P|0.05|0.25": {
+   "emergency_mean_s": [
+    107.5,
+    14.660983747499499,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.07096879923519,
+    1.62027260028261,
+    10
+   ],
+   "qmax_veh": [
+    13,
+    1.1547005383792515,
+    10
+   ],
+   "throughput_vph": [
+    4234.4,
+    53.406616319204,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    70.5,
+    5.873670062235365,
+    10
+   ],
+   "perception": {
+    "other_reads": 1243,
+    "audit_ok": 10,
+    "audit_records": 60,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reads": 12,
+    "target_accepted": 10,
+    "target_unreadable": 1,
+    "flush_claims": 2,
+    "target_abstain": 1
+   },
+   "per_mission": {
+    "A": [
+     107.5,
+     14.660983747499499,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|P|0.05|0.5": {
+   "emergency_mean_s": [
+    104.0,
+    14.560219778561036,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.30939991553623,
+    1.3299385186421515,
+    10
+   ],
+   "qmax_veh": [
+    12.6,
+    1.3498971154211057,
+    10
+   ],
+   "throughput_vph": [
+    4218.8,
+    30.172835465033774,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    58.8,
+    19.555050498528505,
+    10
+   ],
+   "perception": {
+    "other_reads": 2503,
+    "target_reads": 26,
+    "target_accepted": 17,
+    "audit_ok": 10,
+    "audit_records": 67,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "target_abstain": 2,
+    "target_unreadable": 2,
+    "flush_claims": 1
+   },
+   "per_mission": {
+    "A": [
+     104.0,
+     14.560219778561036,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|P|0.05|1.0": {
+   "emergency_mean_s": [
+    95.3,
+    13.736002976767942,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.32698379568882,
+    1.491321952021734,
+    10
+   ],
+   "qmax_veh": [
+    12.5,
+    1.0801234497346435,
+    10
+   ],
+   "throughput_vph": [
+    4244.4,
+    59.58224940739016,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    27.0,
+    16.73320053068151,
+    10
+   ],
+   "perception": {
+    "other_reads": 4578,
+    "target_reads": 50,
+    "target_accepted": 35,
+    "target_abstain": 6,
+    "audit_ok": 10,
+    "audit_records": 85,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 4,
+    "target_unreadable": 5,
+    "flush_claims": 7
+   },
+   "per_mission": {
+    "A": [
+     95.3,
+     13.736002976767942,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|P|0.1|0.25": {
+   "emergency_mean_s": [
+    113.2,
+    14.815907367121026,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.21930354929196,
+    1.6061760117757955,
+    10
+   ],
+   "qmax_veh": [
+    13,
+    1.0540925533894598,
+    10
+   ],
+   "throughput_vph": [
+    4226.8,
+    44.82261334044086,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    70.2,
+    3.794733192202055,
+    10
+   ],
+   "perception": {
+    "other_reads": 1334,
+    "audit_ok": 10,
+    "audit_records": 55,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reads": 12,
+    "target_abstain": 2,
+    "target_accepted": 5,
+    "target_unreadable": 4,
+    "target_reject": 1
+   },
+   "per_mission": {
+    "A": [
+     113.2,
+     14.815907367121026,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|P|0.1|0.5": {
+   "emergency_mean_s": [
+    108.0,
+    16.51262143533445,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.98778462692007,
+    1.8346661099675803,
+    10
+   ],
+   "qmax_veh": [
+    13.1,
+    1.1972189997378648,
+    10
+   ],
+   "throughput_vph": [
+    4231.6,
+    55.440057720027674,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    66.9,
+    9.596874491208062,
+    10
+   ],
+   "perception": {
+    "other_reads": 2554,
+    "target_reads": 26,
+    "target_reject": 10,
+    "target_accepted": 9,
+    "audit_ok": 10,
+    "audit_records": 59,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_abstain": 4,
+    "flush_claims": 4,
+    "target_unreadable": 3
+   },
+   "per_mission": {
+    "A": [
+     108.0,
+     16.51262143533445,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|P|0.1|1.0": {
+   "emergency_mean_s": [
+    97.1,
+    11.522441870830448,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.54542085750967,
+    1.4281470626840511,
+    10
+   ],
+   "qmax_veh": [
+    12.4,
+    0.8432740427115678,
+    10
+   ],
+   "throughput_vph": [
+    4238.0,
+    61.68738390735445,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    31.8,
+    23.28948260481542,
+    10
+   ],
+   "perception": {
+    "other_reads": 4647,
+    "target_reads": 50,
+    "target_unreadable": 2,
+    "target_reject": 14,
+    "target_accepted": 25,
+    "target_abstain": 9,
+    "audit_ok": 10,
+    "audit_records": 75,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "flush_claims": 5
+   },
+   "per_mission": {
+    "A": [
+     97.1,
+     11.522441870830448,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|P|0.2|0.25": {
+   "emergency_mean_s": [
+    120.4,
+    17.231753634883866,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.73101369731388,
+    1.3870375603324685,
+    10
+   ],
+   "qmax_veh": [
+    13.1,
+    1.1972189997378648,
+    10
+   ],
+   "throughput_vph": [
+    4232.0,
+    36.22154055254967,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    73.5,
+    6.041522986797286,
+    10
+   ],
+   "perception": {
+    "other_reads": 1389,
+    "audit_ok": 10,
+    "audit_records": 53,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reads": 12,
+    "target_accepted": 3,
+    "target_reject": 5,
+    "target_abstain": 3,
+    "target_unreadable": 1
+   },
+   "per_mission": {
+    "A": [
+     120.4,
+     17.231753634883866,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|P|0.2|0.5": {
+   "emergency_mean_s": [
+    121.2,
+    17.0215549622628,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.1645167725381,
+    1.365822343793324,
+    10
+   ],
+   "qmax_veh": [
+    12.9,
+    1.1005049346146119,
+    10
+   ],
+   "throughput_vph": [
+    4230.0,
+    39.6540596212348,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    69.3,
+    5.558776843874918,
+    10
+   ],
+   "perception": {
+    "other_reads": 2906,
+    "target_reads": 26,
+    "target_abstain": 4,
+    "target_reject": 15,
+    "audit_ok": 10,
+    "audit_records": 53,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_unreadable": 4,
+    "target_accepted": 3
+   },
+   "per_mission": {
+    "A": [
+     121.2,
+     17.0215549622628,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "rq4|single|medium|P|0.2|1.0": {
+   "emergency_mean_s": [
+    106.1,
+    18.131923964838002,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.53273137602999,
+    1.4552946689456165,
+    10
+   ],
+   "qmax_veh": [
+    12.3,
+    0.9486832980505138,
+    10
+   ],
+   "throughput_vph": [
+    4244.4,
+    44.159307563009236,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    50.7,
+    24.226019070412704,
+    10
+   ],
+   "perception": {
+    "other_reads": 5012,
+    "target_reads": 50,
+    "target_accepted": 15,
+    "target_reject": 22,
+    "audit_ok": 10,
+    "audit_records": 65,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_unreadable": 3,
+    "target_abstain": 10,
+    "flush_claims": 2
+   },
+   "per_mission": {
+    "A": [
+     106.1,
+     18.131923964838002,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|blocked|medium|B0|None|None": {
+   "emergency_mean_s": null,
+   "ordinary_delay_s": [
+    101.17789597802526,
+    5.837075980350001,
+    10
+   ],
+   "qmax_veh": [
+    19.7,
+    0.6749485577105528,
+    10
+   ],
+   "throughput_vph": [
+    1548.0,
+    217.13283184877102,
+    10
+   ],
+   "emergency_completion": [
+    0.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    0.0,
+    0.0,
+    10
+   ],
+   "perception": {},
+   "per_mission": {
+    "A": null
+   },
+   "n": 10
+  },
+  "scenarios|blocked|medium|B1|None|None": {
+   "emergency_mean_s": null,
+   "ordinary_delay_s": [
+    65.09108501193063,
+    3.8977310433113375,
+    10
+   ],
+   "qmax_veh": [
+    19.9,
+    0.7378647873726218,
+    10
+   ],
+   "throughput_vph": [
+    1505.6,
+    290.2394413813073,
+    10
+   ],
+   "emergency_completion": [
+    0.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    1,
+    0.4714045207910317,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    40.5,
+    3.24037034920393,
+    10
+   ],
+   "perception": {
+    "other_reads": 27804,
+    "target_reads": 16,
+    "target_accepted": 14,
+    "target_unreadable": 2
+   },
+   "per_mission": {
+    "A": null
+   },
+   "n": 10
+  },
+  "scenarios|blocked|medium|P|None|None": {
+   "emergency_mean_s": [
+    94.1,
+    9.085397319019375,
+    10
+   ],
+   "ordinary_delay_s": [
+    64.47842621870396,
+    2.5096004442082664,
+    10
+   ],
+   "qmax_veh": [
+    19.7,
+    0.6749485577105528,
+    10
+   ],
+   "throughput_vph": [
+    1552.8,
+    277.44100473994666,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    21.3,
+    18.944656238633627,
+    10
+   ],
+   "perception": {
+    "other_reads": 3746,
+    "target_reads": 50,
+    "target_accepted": 39,
+    "target_unreadable": 4,
+    "audit_ok": 10,
+    "audit_records": 89,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 6,
+    "target_abstain": 1
+   },
+   "per_mission": {
+    "A": [
+     94.1,
+     9.085397319019375,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|degraded|medium|B0|None|None": {
+   "emergency_mean_s": [
+    225.2,
+    5.329165037789691,
+    10
+   ],
+   "ordinary_delay_s": [
+    104.0156246307356,
+    2.3831179133045004,
+    10
+   ],
+   "qmax_veh": [
+    14,
+    0.6666666666666666,
+    10
+   ],
+   "throughput_vph": [
+    3451.6,
+    50.2951289887997,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    0.0,
+    0.0,
+    10
+   ],
+   "perception": {},
+   "per_mission": {
+    "A": [
+     225.2,
+     5.329165037789691,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|degraded|medium|B1|None|None": {
+   "emergency_mean_s": [
+    100.0,
+    6.342099196813483,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.99116612650795,
+    2.02424766169996,
+    10
+   ],
+   "qmax_veh": [
+    13,
+    1.3333333333333333,
+    10
+   ],
+   "throughput_vph": [
+    4215.2,
+    70.69936350491425,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.1,
+    0.31622776601683794,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    76.5,
+    16.446884203398525,
+    10
+   ],
+   "perception": {
+    "other_reads": 23231,
+    "target_reads": 23,
+    "target_unreadable": 7,
+    "target_accepted": 13,
+    "target_reject": 3
+   },
+   "per_mission": {
+    "A": [
+     100.0,
+     6.342099196813483,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|degraded|medium|P|None|None": {
+   "emergency_mean_s": [
+    114.4,
+    15.88989895779356,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.89559985304172,
+    1.773892808965146,
+    10
+   ],
+   "qmax_veh": [
+    13.1,
+    0.8755950357709131,
+    10
+   ],
+   "throughput_vph": [
+    4203.6,
+    49.40355362836879,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    66.0,
+    12.649110640673518,
+    10
+   ],
+   "perception": {
+    "other_reads": 2274,
+    "target_reads": 26,
+    "target_unreadable": 7,
+    "target_accepted": 8,
+    "audit_ok": 10,
+    "audit_records": 58,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 7,
+    "target_abstain": 4
+   },
+   "per_mission": {
+    "A": [
+     114.4,
+     15.88989895779356,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|expired|medium|B0|None|None": {
+   "emergency_mean_s": null,
+   "ordinary_delay_s": [
+    104.0156246307356,
+    2.3831179133045004,
+    10
+   ],
+   "qmax_veh": [
+    14,
+    0.6666666666666666,
+    10
+   ],
+   "throughput_vph": [
+    3451.6,
+    50.2951289887997,
+    10
+   ],
+   "emergency_completion": null,
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    0.0,
+    0.0,
+    10
+   ],
+   "perception": {},
+   "per_mission": {},
+   "n": 10
+  },
+  "scenarios|expired|medium|B1|None|None": {
+   "emergency_mean_s": null,
+   "ordinary_delay_s": [
+    71.59765961098647,
+    1.7052588154344066,
+    10
+   ],
+   "qmax_veh": [
+    13.4,
+    0.8432740427115678,
+    10
+   ],
+   "throughput_vph": [
+    4276.0,
+    60.28082429577235,
+    10
+   ],
+   "emergency_completion": null,
+   "safety_violations": [
+    0.5,
+    0.7071067811865476,
+    10
+   ],
+   "false_preemptions": [
+    4.4,
+    0.699205898780101,
+    10
+   ],
+   "wasted_priority_s": [
+    57.6,
+    13.251415018781957,
+    10
+   ],
+   "perception": {
+    "other_reads": 56369,
+    "false_accepts": 44
+   },
+   "per_mission": {},
+   "n": 10
+  },
+  "scenarios|expired|medium|P|None|None": {
+   "emergency_mean_s": null,
+   "ordinary_delay_s": [
+    70.9560967656598,
+    2.0703574075961324,
+    10
+   ],
+   "qmax_veh": [
+    12.9,
+    1.3703203194062976,
+    10
+   ],
+   "throughput_vph": [
+    4311.2,
+    78.44715135398835,
+    10
+   ],
+   "emergency_completion": null,
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    0.0,
+    0.0,
+    10
+   ],
+   "perception": {
+    "audit_ok": 10,
+    "audit_records": 40,
+    "missions_closed": 0,
+    "missions_unresolved": 0
+   },
+   "per_mission": {},
+   "n": 10
+  },
+  "scenarios|lookalike|medium|B0|None|None": {
+   "emergency_mean_s": null,
+   "ordinary_delay_s": [
+    103.4175783698802,
+    2.275383245350803,
+    10
+   ],
+   "qmax_veh": [
+    14,
+    0.6666666666666666,
+    10
+   ],
+   "throughput_vph": [
+    3463.2,
+    49.16367222519761,
+    10
+   ],
+   "emergency_completion": null,
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    0.0,
+    0.0,
+    10
+   ],
+   "perception": {},
+   "per_mission": {},
+   "n": 10
+  },
+  "scenarios|lookalike|medium|B1|None|None": {
+   "emergency_mean_s": null,
+   "ordinary_delay_s": [
+    71.00057252690452,
+    1.4223320372748944,
+    10
+   ],
+   "qmax_veh": [
+    13.4,
+    1.429840705968481,
+    10
+   ],
+   "throughput_vph": [
+    4290.4,
+    57.13765055645105,
+    10
+   ],
+   "emergency_completion": null,
+   "safety_violations": [
+    0.2,
+    0.4216370213557839,
+    10
+   ],
+   "false_preemptions": [
+    3.1,
+    1.1005049346146119,
+    10
+   ],
+   "wasted_priority_s": [
+    40.8,
+    15.112908389850048,
+    10
+   ],
+   "perception": {
+    "other_reads": 56423,
+    "false_accepts": 31
+   },
+   "per_mission": {},
+   "n": 10
+  },
+  "scenarios|lookalike|medium|P|None|None": {
+   "emergency_mean_s": null,
+   "ordinary_delay_s": [
+    70.94094017005797,
+    2.2054752579318184,
+    10
+   ],
+   "qmax_veh": [
+    12.9,
+    1.1972189997378648,
+    10
+   ],
+   "throughput_vph": [
+    4305.2,
+    77.70142283839537,
+    10
+   ],
+   "emergency_completion": null,
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    0.0,
+    0.0,
+    10
+   ],
+   "perception": {
+    "audit_ok": 10,
+    "audit_records": 0,
+    "missions_closed": 0,
+    "missions_unresolved": 0
+   },
+   "per_mission": {},
+   "n": 10
+  },
+  "scenarios|lookalike_active|medium|B0|None|None": {
+   "emergency_mean_s": [
+    224.8,
+    5.2451035367389185,
+    10
+   ],
+   "ordinary_delay_s": [
+    104.63386986453332,
+    2.3337028460363842,
+    10
+   ],
+   "qmax_veh": [
+    13.6,
+    0.8432740427115678,
+    10
+   ],
+   "throughput_vph": [
+    3424.8,
+    40.65245653367361,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    0.0,
+    0.0,
+    10
+   ],
+   "perception": {},
+   "per_mission": {
+    "A": [
+     224.8,
+     5.2451035367389185,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|lookalike_active|medium|B1|None|None": {
+   "emergency_mean_s": [
+    97.1,
+    7.248754682319194,
+    10
+   ],
+   "ordinary_delay_s": [
+    71.87182249529064,
+    1.7680720262470089,
+    10
+   ],
+   "qmax_veh": [
+    13,
+    1.3333333333333333,
+    10
+   ],
+   "throughput_vph": [
+    4263.6,
+    71.24168567473525,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.2,
+    0.4216370213557839,
+    10
+   ],
+   "false_preemptions": [
+    0.8,
+    0.4216370213557839,
+    10
+   ],
+   "wasted_priority_s": [
+    14.4,
+    13.175735273600484,
+    10
+   ],
+   "perception": {
+    "other_reads": 56071,
+    "target_reads": 50,
+    "target_accepted": 46,
+    "false_accepts": 31,
+    "target_unreadable": 4
+   },
+   "per_mission": {
+    "A": [
+     97.1,
+     7.248754682319194,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|lookalike_active|medium|P|None|None": {
+   "emergency_mean_s": [
+    97.0,
+    12.39175353029407,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.31225850718579,
+    1.9508815419936059,
+    10
+   ],
+   "qmax_veh": [
+    13.6,
+    1.6465452046971292,
+    10
+   ],
+   "throughput_vph": [
+    4237.2,
+    72.64036221152963,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.8,
+    16.625281952496323,
+    10
+   ],
+   "perception": {
+    "other_reads": 4656,
+    "target_reads": 50,
+    "target_accepted": 34,
+    "target_abstain": 4,
+    "target_unreadable": 7,
+    "audit_ok": 10,
+    "audit_records": 84,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "flush_claims": 4
+   },
+   "per_mission": {
+    "A": [
+     97.0,
+     12.39175353029407,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|private|medium|B0|None|None": {
+   "emergency_mean_s": [
+    225.8,
+    4.61398839279954,
+    10
+   ],
+   "ordinary_delay_s": [
+    103.4175783698802,
+    2.275383245350803,
+    10
+   ],
+   "qmax_veh": [
+    14,
+    0.6666666666666666,
+    10
+   ],
+   "throughput_vph": [
+    3463.2,
+    49.16367222519761,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    0.0,
+    0.0,
+    10
+   ],
+   "perception": {},
+   "per_mission": {
+    "A": [
+     225.8,
+     4.61398839279954,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|private|medium|B1|None|None": {
+   "emergency_mean_s": [
+    146.0,
+    10.055402085998905,
+    10
+   ],
+   "ordinary_delay_s": [
+    70.94094017005797,
+    2.2054752579318184,
+    10
+   ],
+   "qmax_veh": [
+    12.9,
+    1.1972189997378648,
+    10
+   ],
+   "throughput_vph": [
+    4305.2,
+    77.70142283839537,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    0.0,
+    0.0,
+    10
+   ],
+   "perception": {
+    "other_reads": 56653
+   },
+   "per_mission": {
+    "A": [
+     146.0,
+     10.055402085998905,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|private|medium|P|None|None": {
+   "emergency_mean_s": [
+    98.6,
+    9.582391258043172,
+    10
+   ],
+   "ordinary_delay_s": [
+    71.6361326682107,
+    2.6165382956213086,
+    10
+   ],
+   "qmax_veh": [
+    13,
+    1.3333333333333333,
+    10
+   ],
+   "throughput_vph": [
+    4281.6,
+    94.58588102295653,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    15.6,
+    12.712198865656562,
+    10
+   ],
+   "perception": {
+    "other_reads": 3447,
+    "target_reads": 40,
+    "target_accepted": 34,
+    "audit_ok": 10,
+    "audit_records": 84,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_abstain": 3,
+    "flush_claims": 5,
+    "target_unreadable": 3
+   },
+   "per_mission": {
+    "A": [
+     98.6,
+     9.582391258043172,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|single|medium|B0|None|None": {
+   "emergency_mean_s": [
+    225.2,
+    5.329165037789691,
+    10
+   ],
+   "ordinary_delay_s": [
+    104.0156246307356,
+    2.3831179133045004,
+    10
+   ],
+   "qmax_veh": [
+    14,
+    0.6666666666666666,
+    10
+   ],
+   "throughput_vph": [
+    3451.6,
+    50.2951289887997,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    0.0,
+    0.0,
+    10
+   ],
+   "perception": {},
+   "per_mission": {
+    "A": [
+     225.2,
+     5.329165037789691,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|single|medium|B1|None|None": {
+   "emergency_mean_s": [
+    96.9,
+    7.400450436741447,
+    10
+   ],
+   "ordinary_delay_s": [
+    71.70834131332492,
+    1.4553821508362963,
+    10
+   ],
+   "qmax_veh": [
+    13.2,
+    1.0327955589886446,
+    10
+   ],
+   "throughput_vph": [
+    4265.6,
+    63.279275174947024,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.2,
+    0.4216370213557839,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    22.5,
+    17.7341478509682,
+    10
+   ],
+   "perception": {
+    "other_reads": 56145,
+    "target_reads": 50,
+    "target_accepted": 39,
+    "target_unreadable": 10,
+    "target_reject": 1
+   },
+   "per_mission": {
+    "A": [
+     96.9,
+     7.400450436741447,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|single|medium|P|None|None": {
+   "emergency_mean_s": [
+    96.5,
+    12.82575533838066,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.85549665726793,
+    1.426419708671439,
+    10
+   ],
+   "qmax_veh": [
+    13.3,
+    1.2516655570345725,
+    10
+   ],
+   "throughput_vph": [
+    4235.2,
+    61.09518984520977,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.2,
+    22.812277396174192,
+    10
+   ],
+   "perception": {
+    "other_reads": 4621,
+    "target_reads": 50,
+    "target_accepted": 38,
+    "audit_ok": 10,
+    "audit_records": 88,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "target_abstain": 1,
+    "target_unreadable": 6,
+    "flush_claims": 5
+   },
+   "per_mission": {
+    "A": [
+     96.5,
+     12.82575533838066,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|two_compatible|medium|B0|None|None": {
+   "emergency_mean_s": [
+    160.65,
+    22.15356755819603,
+    10
+   ],
+   "ordinary_delay_s": [
+    104.58489134940247,
+    2.43535611444423,
+    10
+   ],
+   "qmax_veh": [
+    14.5,
+    1.8408935028645435,
+    10
+   ],
+   "throughput_vph": [
+    3428.0,
+    57.41080037762929,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    0.0,
+    0.0,
+    10
+   ],
+   "perception": {},
+   "per_mission": {
+    "A": [
+     225.2,
+     4.077035960378842,
+     10
+    ],
+    "B": [
+     96.1,
+     43.4650562073847,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|two_compatible|medium|B1|None|None": {
+   "emergency_mean_s": [
+    85.3,
+    3.8744175189454104,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.08621298650827,
+    1.6189263918164274,
+    10
+   ],
+   "qmax_veh": [
+    13.4,
+    1.776388345929897,
+    10
+   ],
+   "throughput_vph": [
+    4241.2,
+    57.536075639549836,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.8,
+    0.4216370213557839,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    13.2,
+    11.933147112141038,
+    10
+   ],
+   "perception": {
+    "other_reads": 55985,
+    "target_reads": 90,
+    "target_accepted": 79,
+    "target_unreadable": 9,
+    "target_reject": 2
+   },
+   "per_mission": {
+    "A": [
+     97.3,
+     7.36432843736164,
+     10
+    ],
+    "B": [
+     73.3,
+     4.571651780264984,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|two_compatible|medium|P|None|None": {
+   "emergency_mean_s": [
+    84.4,
+    6.501281924871945,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.19668984304742,
+    0.9721236278772569,
+    10
+   ],
+   "qmax_veh": [
+    12.4,
+    0.9660917830792959,
+    10
+   ],
+   "throughput_vph": [
+    4257.2,
+    34.25654844129967,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    28.2,
+    25.424397731313125,
+    10
+   ],
+   "perception": {
+    "other_reads": 4739,
+    "target_reads": 90,
+    "target_accepted": 64,
+    "audit_ok": 10,
+    "audit_records": 164,
+    "missions_closed": 20,
+    "missions_unresolved": 0,
+    "target_reject": 8,
+    "target_unreadable": 12,
+    "target_abstain": 6,
+    "flush_claims": 5
+   },
+   "per_mission": {
+    "A": [
+     97.9,
+     11.376877134492283,
+     10
+    ],
+    "B": [
+     70.9,
+     10.94887107321014,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|two_conflicting|medium|B0|None|None": {
+   "emergency_mean_s": [
+    182.15,
+    2.5500544656492687,
+    10
+   ],
+   "ordinary_delay_s": [
+    103.92980356806345,
+    3.466267629875799,
+    10
+   ],
+   "qmax_veh": [
+    13.8,
+    0.7888106377466154,
+    10
+   ],
+   "throughput_vph": [
+    3456.0,
+    65.10162995057975,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    0.0,
+    0.0,
+    10
+   ],
+   "perception": {},
+   "per_mission": {
+    "A": [
+     225.3,
+     4.423422506008969,
+     10
+    ],
+    "B": [
+     139.0,
+     4.83045891539648,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|two_conflicting|medium|B1|None|None": {
+   "emergency_mean_s": [
+    91.7,
+    6.876691711054734,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.2084149417183,
+    1.7592295758219243,
+    10
+   ],
+   "qmax_veh": [
+    13.8,
+    1.2292725943057183,
+    10
+   ],
+   "throughput_vph": [
+    4222.4,
+    59.48519890602106,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    1.1,
+    0.31622776601683794,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    15.9,
+    19.547378340841515,
+    10
+   ],
+   "perception": {
+    "other_reads": 55644,
+    "target_reads": 90,
+    "target_accepted": 81,
+    "target_unreadable": 6,
+    "target_reject": 3
+   },
+   "per_mission": {
+    "A": [
+     103.5,
+     8.605553762283725,
+     10
+    ],
+    "B": [
+     79.9,
+     7.781031065639337,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "scenarios|two_conflicting|medium|P|None|None": {
+   "emergency_mean_s": [
+    93.6,
+    5.6950270704653665,
+    10
+   ],
+   "ordinary_delay_s": [
+    73.13232506428014,
+    2.4950679527174304,
+    10
+   ],
+   "qmax_veh": [
+    12.8,
+    0.6324555320336759,
+    10
+   ],
+   "throughput_vph": [
+    4232.0,
+    96.33275663033837,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    35.1,
+    22.273302404448245,
+    10
+   ],
+   "perception": {
+    "other_reads": 4733,
+    "target_reads": 90,
+    "target_accepted": 57,
+    "target_reject": 14,
+    "target_unreadable": 17,
+    "audit_ok": 10,
+    "audit_records": 157,
+    "missions_closed": 20,
+    "missions_unresolved": 0,
+    "target_abstain": 2,
+    "flush_claims": 21
+   },
+   "per_mission": {
+    "A": [
+     103.2,
+     11.390054140930733,
+     10
+    ],
+    "B": [
+     84.0,
+     4.546060565661952,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "table1|single|high|B0|None|None": {
+   "emergency_mean_s": [
+    227.1,
+    7.460265112953799,
+    10
+   ],
+   "ordinary_delay_s": [
+    109.13293464648137,
+    2.2005013993432563,
+    10
+   ],
+   "qmax_veh": [
+    15.9,
+    0.7378647873726218,
+    10
+   ],
+   "throughput_vph": [
+    4718.8,
+    64.11240129647305,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    0.0,
+    0.0,
+    10
+   ],
+   "perception": {},
+   "per_mission": {
+    "A": [
+     227.1,
+     7.460265112953799,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "table1|single|high|B1|None|None": {
+   "emergency_mean_s": [
+    94.3,
+    10.154911236550628,
+    10
+   ],
+   "ordinary_delay_s": [
+    79.23082490893415,
+    1.7386501146654507,
+    10
+   ],
+   "qmax_veh": [
+    15.8,
+    0.7888106377466154,
+    10
+   ],
+   "throughput_vph": [
+    5753.2,
+    109.9502917989155,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.1,
+    0.31622776601683794,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    1.8,
+    5.692099788303083,
+    10
+   ],
+   "perception": {
+    "other_reads": 75573,
+    "target_reads": 50,
+    "target_accepted": 47,
+    "target_unreadable": 3
+   },
+   "per_mission": {
+    "A": [
+     94.3,
+     10.154911236550628,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "table1|single|high|P|None|None": {
+   "emergency_mean_s": [
+    95.4,
+    11.758684733704985,
+    10
+   ],
+   "ordinary_delay_s": [
+    79.22606604907,
+    2.0125364522527907,
+    10
+   ],
+   "qmax_veh": [
+    15.6,
+    1.0749676997731399,
+    10
+   ],
+   "throughput_vph": [
+    5730.4,
+    90.21850019689852,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    15.0,
+    20.83266665599966,
+    10
+   ],
+   "perception": {
+    "other_reads": 6078,
+    "target_reads": 50,
+    "target_accepted": 40,
+    "audit_ok": 10,
+    "audit_records": 90,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_abstain": 5,
+    "target_unreadable": 2,
+    "flush_claims": 16,
+    "target_reject": 3
+   },
+   "per_mission": {
+    "A": [
+     95.4,
+     11.758684733704985,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "table1|single|low|B0|None|None": {
+   "emergency_mean_s": [
+    224.3,
+    7.040359839288519,
+    10
+   ],
+   "ordinary_delay_s": [
+    100.39026844259915,
+    4.1183481139687785,
+    10
+   ],
+   "qmax_veh": [
+    10.7,
+    1.4181364924121764,
+    10
+   ],
+   "throughput_vph": [
+    2112.0,
+    51.70858514577418,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    0.0,
+    0.0,
+    10
+   ],
+   "perception": {},
+   "per_mission": {
+    "A": [
+     224.3,
+     7.040359839288519,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "table1|single|low|B1|None|None": {
+   "emergency_mean_s": [
+    90.5,
+    8.07258735887489,
+    10
+   ],
+   "ordinary_delay_s": [
+    67.58953009047129,
+    1.8844249073131951,
+    10
+   ],
+   "qmax_veh": [
+    8.9,
+    0.8755950357709131,
+    10
+   ],
+   "throughput_vph": [
+    2641.2,
+    42.501764669246384,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.2,
+    0.4216370213557839,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    20.1,
+    23.368782595591068,
+    10
+   ],
+   "perception": {
+    "other_reads": 34803,
+    "target_reads": 50,
+    "target_accepted": 38,
+    "target_unreadable": 11,
+    "target_reject": 1
+   },
+   "per_mission": {
+    "A": [
+     90.5,
+     8.07258735887489,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "table1|single|low|P|None|None": {
+   "emergency_mean_s": [
+    86.9,
+    10.989388821343372,
+    10
+   ],
+   "ordinary_delay_s": [
+    67.08041300915419,
+    1.856585999193694,
+    10
+   ],
+   "qmax_veh": [
+    9.2,
+    0.7888106377466154,
+    10
+   ],
+   "throughput_vph": [
+    2660.8,
+    54.41568401358809,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    17.7,
+    15.45639026422405,
+    10
+   ],
+   "perception": {
+    "other_reads": 2598,
+    "target_reads": 50,
+    "target_accepted": 35,
+    "target_reject": 3,
+    "target_unreadable": 9,
+    "audit_ok": 10,
+    "audit_records": 85,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_abstain": 3
+   },
+   "per_mission": {
+    "A": [
+     86.9,
+     10.989388821343372,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "table1|single|medium|B0|None|None": {
+   "emergency_mean_s": [
+    225.2,
+    5.329165037789691,
+    10
+   ],
+   "ordinary_delay_s": [
+    104.0156246307356,
+    2.3831179133045004,
+    10
+   ],
+   "qmax_veh": [
+    14,
+    0.6666666666666666,
+    10
+   ],
+   "throughput_vph": [
+    3451.6,
+    50.2951289887997,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    0.0,
+    0.0,
+    10
+   ],
+   "perception": {},
+   "per_mission": {
+    "A": [
+     225.2,
+     5.329165037789691,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "table1|single|medium|B1|None|None": {
+   "emergency_mean_s": [
+    96.9,
+    7.400450436741447,
+    10
+   ],
+   "ordinary_delay_s": [
+    71.70834131332492,
+    1.4553821508362963,
+    10
+   ],
+   "qmax_veh": [
+    13.2,
+    1.0327955589886446,
+    10
+   ],
+   "throughput_vph": [
+    4265.6,
+    63.279275174947024,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0.2,
+    0.4216370213557839,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    22.5,
+    17.7341478509682,
+    10
+   ],
+   "perception": {
+    "other_reads": 56145,
+    "target_reads": 50,
+    "target_accepted": 39,
+    "target_unreadable": 10,
+    "target_reject": 1
+   },
+   "per_mission": {
+    "A": [
+     96.9,
+     7.400450436741447,
+     10
+    ]
+   },
+   "n": 10
+  },
+  "table1|single|medium|P|None|None": {
+   "emergency_mean_s": [
+    96.5,
+    12.82575533838066,
+    10
+   ],
+   "ordinary_delay_s": [
+    72.85549665726793,
+    1.426419708671439,
+    10
+   ],
+   "qmax_veh": [
+    13.3,
+    1.2516655570345725,
+    10
+   ],
+   "throughput_vph": [
+    4235.2,
+    61.09518984520977,
+    10
+   ],
+   "emergency_completion": [
+    1.0,
+    0.0,
+    10
+   ],
+   "safety_violations": [
+    0,
+    0.0,
+    10
+   ],
+   "false_preemptions": [
+    0,
+    0.0,
+    10
+   ],
+   "wasted_priority_s": [
+    25.2,
+    22.812277396174192,
+    10
+   ],
+   "perception": {
+    "other_reads": 4621,
+    "target_reads": 50,
+    "target_accepted": 38,
+    "audit_ok": 10,
+    "audit_records": 88,
+    "missions_closed": 10,
+    "missions_unresolved": 0,
+    "target_reject": 5,
+    "target_abstain": 1,
+    "target_unreadable": 6,
+    "flush_claims": 5
+   },
+   "per_mission": {
+    "A": [
+     96.5,
+     12.82575533838066,
+     10
+    ]
+   },
+   "n": 10
+  }
+ }
+}

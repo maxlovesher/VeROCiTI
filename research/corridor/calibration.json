@@ -1,0 +1,34 @@
+{
+  "tau": 0.4,
+  "delta": 0.35,
+  "target_far_lookalike": 0.005,
+  "calibration": {
+    "recall": 0.7609,
+    "far_lookalike": 0.00475,
+    "far_random": 0.0,
+    "n_per_class": 16000
+  },
+  "held_out": {
+    "recall": 0.7596,
+    "far_lookalike": 0.00519,
+    "far_random": 0.0,
+    "n_per_class": 16000
+  },
+  "seeds": {
+    "calibration": [
+      1000,
+      1999
+    ],
+    "held_out": [
+      2000,
+      2999
+    ]
+  },
+  "error_rates": [
+    0.01,
+    0.03,
+    0.05,
+    0.1
+  ],
+  "note": "simulated OCR reads only; plausibility off (text evidence alone)"
+}
