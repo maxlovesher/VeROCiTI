@@ -201,7 +201,8 @@ $npm  = (Get-Command npm.cmd -ErrorAction SilentlyContinue).Source
 if (-not $node -or -not $npm) { Fail 'Node.js 18+ was not found. Install it from https://nodejs.org/.' }
 
 # --- 2. First-run installs --------------------------------------------------
-& $python -c "import flask" 2>$null
+# Check every core package, not just one: an interrupted install leaves some out.
+& $python -c "import flask, numpy, cv2, sklearn, requests, serial, PIL" 2>$null
 if ($LASTEXITCODE -ne 0) {
     Step 'Installing Python packages (first run only - this can take several minutes)'
     & $python -m pip install -r (Join-Path $BackendDir 'requirements.txt')

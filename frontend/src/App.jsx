@@ -21,7 +21,7 @@ import LoginScreen from "./components/common/Login/LoginScreen";
 import PortalSelector from "./components/PortalSelector/PortalSelector";
 import VehicleTrackingView from "./components/views/VehicleTracking/VehicleTrackingView";
 import GuidedTour from "./components/common/GuidedTour/GuidedTour";
-import { getCurrentUser, logout as authLogout } from "./services/authService";
+import { fetchSession, logout as authLogout } from "./services/authService";
 import { BBSR_INTERSECTIONS, BBSR_INTERSECTION_MAP } from "./data/bbsrCityData";
 
 import {
@@ -34,7 +34,20 @@ import {
 import "./App.css";
 
 export default function App() {
-  const [currentUser, setCurrentUser] = useState(() => getCurrentUser() || { email: "admin@verociti.dev", name: "Operator", role: "admin" });
+  const [currentUser, setCurrentUser] = useState(null);
+  // Keep in step with the backend, so an expired session shows the sign-in screen instead of a dead page.
+  // When the backend can't be reached the current screen stays as it is.
+  useEffect(() => {
+    let alive = true;
+    async function check() {
+      const session = await fetchSession();
+      if (!alive || !session) return;
+      setCurrentUser(prev => (prev && session.user && prev.email === session.user.email ? prev : session.user));
+    }
+    check();
+    const timer = setInterval(check, 15000);
+    return () => { alive = false; clearInterval(timer); };
+  }, []);
   const [activePortal, setActivePortal] = useState(() => {
     const params = new URLSearchParams(window.location.search);
     const p = params.get("portal");
@@ -263,11 +276,10 @@ export default function App() {
   }, []);
 
   if (loading) return <LoadingScreen onComplete={handleLoadingComplete} />;
-  // No authentication required
+  if (!currentUser) return <LoginScreen onLoginSuccess={setCurrentUser} />;
 
-
-  function handleLogout() {
-    authLogout();
+  async function handleLogout() {
+    await authLogout();
     setCurrentUser(null);
     setActivePortal(null);
   }

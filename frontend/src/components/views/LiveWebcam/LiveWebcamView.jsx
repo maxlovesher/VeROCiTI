@@ -405,7 +405,7 @@ export default function LiveWebcamView() {
   const gated = totals.rfAccepted + totals.rfDeferred;
   const stages = [
     { n: 1, name: "Frame ingestion", detail: `${FRAMES_PER_BURST} frames/sec, ≤${MAX_FRAME_WIDTH}px`, value: totals.framesSent, max: totals.framesSent },
-    { n: 2, name: "YOLOv8 + BoT-SORT tracking", detail: `${trackList.length} unique vehicles`, value: totals.tracked, max: totals.framesSent },
+    { n: 2, name: "YOLOv8 detection + tracking", detail: `${trackList.length} unique vehicles`, value: totals.tracked, max: totals.framesSent },
     { n: 3, name: "IQA + Random Forest gate", detail: `${totals.rfAccepted} accepted / ${totals.rfDeferred} deferred (≥0.42)`, value: totals.rfAccepted, max: gated },
     { n: 4, name: "Restoration + EasyOCR", detail: `${totals.ocrRuns} OCR runs (best frames only)`, value: totals.ocrRuns, max: Math.max(totals.rfAccepted, 1) },
     { n: 5, name: "Consensus voting + RTO syntax", detail: `${confirmed} plates confirmed`, value: confirmed, max: Math.max(trackList.length, 1) },
@@ -479,7 +479,7 @@ export default function LiveWebcamView() {
               </p>
               <ul>
                 <li><strong>YOLOv8</strong> deep multi-class vehicle detection</li>
-                <li><strong>BoT-SORT & ByteTrack</strong> spatial-temporal vehicle trajectory tracking</li>
+                <li><strong>Vehicle tracking</strong> that follows each vehicle from frame to frame</li>
                 <li><strong>IQA + Random Forest</strong> real-time image quality gating</li>
                 <li><strong>Multi-scale Super-Resolution + Deep OCR</strong> license plate recognition</li>
               </ul>
@@ -537,7 +537,7 @@ export default function LiveWebcamView() {
             {!isActive && (
               <div className="lw-placeholder">
                 <i className="fas fa-camera" />
-                <p>Select a camera and click Start. Every second is split into 24 frames for multi-frame ANPR.</p>
+                <p>Select a camera and click Start. Frames are read continuously and each plate is confirmed across several of them.</p>
               </div>
             )}
           </div>

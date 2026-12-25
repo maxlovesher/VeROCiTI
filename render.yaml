@@ -13,3 +13,7 @@ services:
         value: "1"
       - key: TEAM_MEMBERS
         sync: false
+      - key: VEROCITI_SECRET_KEY
+        generateValue: true
+      - key: VEROCITI_API_KEY
+        generateValue: true

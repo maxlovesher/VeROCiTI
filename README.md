@@ -6,11 +6,11 @@
 
 ## What it does
 
-- **Adaptive signal control.** Multi-agent traffic-signal simulation (CityFlow) across 100 junctions, with congestion scoring and manual override.
+- **Adaptive signal control.** One agent per junction on a simulated 5-junction network, with congestion scoring, fair waiting times and manual override. The 100-junction Matrix Grid and the city map show the interface at city scale on generated data, and say so on screen.
 - **Emergency green corridor.** Routes an ambulance along the fastest path and pre-empts the signals ahead of it.
 - **Live GIS map, analytics and incidents.** City-wide congestion, fleet tracking and incident response on one dashboard.
 - **Vehicle intelligence (ANPR).** Number-plate recognition and re-identification of vehicles without plates, in three modes:
-  - **Live camera:** each second of a webcam feed is split into 24 frames, tracked (YOLOv8 + BoT-SORT), quality-gated (image-quality metrics + Random Forest), read with OCR and voted across frames.
+  - **Live camera:** webcam frames are read continuously, vehicles are detected (YOLOv8) and tracked, and frames are quality-gated (image-quality metrics + Random Forest), read with OCR and voted across frames.
   - **Image analysis:** upload vehicle photos. Each vehicle gets a *plated* card (plate, decoded state/RTO, registration record) or a *no-plate* card (type, colour, make/model, damage, occupants, clothing, cross-camera re-identification). Fields the model is unsure about are left blank rather than guessed.
   - **Video analysis:** upload a clip and get the same cards per vehicle, plus the scene conditions (glare, fog, rain, defocus) that were detected.
 
@@ -70,7 +70,9 @@ Sign-in is verified by the backend. Accounts come from the `TEAM_MEMBERS` enviro
 python "city flow model/scripts/make_team_members.py" you@example.com:your-password
 ```
 
-Without `TEAM_MEMBERS`, only the public demo account `demo@verociti.dev` / `verociti-demo` can sign in. Repeated failed attempts from one client are temporarily locked out.
+Without `TEAM_MEMBERS`, only the public demo account `demo@verociti.dev` / `verociti-demo` can sign in, and the sign-in screen offers it as a button. **Anyone who can reach the dashboard can use that account, so set `TEAM_MEMBERS` before putting it on a shared network.** Repeated failed attempts from one client are temporarily locked out.
+
+Every `/api/` route needs a signed-in session (12 hours). Scripts send an `X-API-Key` header instead; the key is generated on first start and kept in `city flow model/data/auth_secrets.json` (git-ignored), or set with `VEROCITI_API_KEY`. A Colab AI engine needs that same `VEROCITI_API_KEY` to register itself with the backend.
 
 ### One-time model download
 
@@ -97,12 +99,12 @@ Secrets and local configuration are git-ignored.
 ## Notes
 
 - **Registration records are simulated.** No live Vahan/Parivahan API is connected. Only the state and RTO office decoded from the plate are real; owner details are generated from the plate text and are labelled as simulated in the UI.
-- A plate is only reported when the read reaches 60% confidence and forms a valid Indian registration with a real state code. Anything weaker is shown as unreadable.
+- A plate is only reported when the read reaches 40% confidence and forms a valid Indian registration with a real state code. Anything weaker is shown as unreadable.
 
 ## Deployment
 
 - **Docker / Render:** the multi-stage `Dockerfile` builds the frontend and serves it with the Flask backend through Gunicorn; `render.yaml` is a Render blueprint.
-- **Firebase Hosting:** `deploy-firebase.bat` builds and deploys the frontend (run `firebase use --add` once to select your project).
+- **Firebase Hosting:** `deploy-firebase.bat` builds and deploys the frontend on its own, without a backend or sign-in (run `firebase use --add` once to select your project).
 
 ## Licence
 

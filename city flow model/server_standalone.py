@@ -39,14 +39,6 @@ app = Flask(__name__, static_folder=STATIC_DIR)
 app.config["JSON_SORT_KEYS"] = False
 
 
-@app.after_request
-def add_cors_headers(response):
-    response.headers["Access-Control-Allow-Origin"] = "*"
-    response.headers["Access-Control-Allow-Headers"] = "Content-Type"
-    response.headers["Access-Control-Allow-Methods"] = "GET, POST, OPTIONS"
-    return response
-
-
 # ── Mount ANPR Vehicle Tracking & Firebase Cloud Engine ──
 try:
     from tracking_api import register_tracking_routes
@@ -63,7 +55,7 @@ except Exception as _feat_err:
     print(f"[Server] Note: could not mount analytics/enforcement routes: {_feat_err}")
 
 
-# -- Team sign-in (accounts come from the TEAM_MEMBERS environment variable) --
+# -- Team sign-in, and the lock on every /api/ route (accounts: TEAM_MEMBERS environment variable) --
 from auth_api import register_auth_routes
 register_auth_routes(app)
 

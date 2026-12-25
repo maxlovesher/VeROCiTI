@@ -12,6 +12,9 @@ const VIEW_TITLES = {
   insights:  { title:"Network Insights",            sub:"Camera analytics, enforcement & privacy" },
 };
 
+// Pages fed by the browser's own city simulation rather than the signal controller, a camera or the board.
+const SIMULATED_VIEWS = new Set(["overview", "map", "emergency", "analytics", "incidents", "detail"]);
+
 export default function TopBar({ currentView, intersection, stats, currentUser, onLogout, onSwitchToTracking, onOpenHub, onMenu, menuOpen }) {
   const { title, sub } = VIEW_TITLES[currentView] || VIEW_TITLES.overview;
   const congColor = stats.avgCongestion > 70 ? "red" : stats.avgCongestion > 40 ? "amber" : "green";
@@ -57,8 +60,12 @@ export default function TopBar({ currentView, intersection, stats, currentUser, 
             <span>Command Hub</span>
           </button>
         )}
+        {SIMULATED_VIEWS.has(currentView) && (
+          <div className="tb-pill" title="The figures on this page are generated for the demo, not measured from real traffic">
+            <span className="tb-pill-label">Simulated data</span>
+          </div>
+        )}
         <div className="tb-pill">
-
           <span className="tb-pill-label">Congestion</span>
           <span className={`tb-pill-val ${congColor}`}>{stats.avgCongestion}%</span>
         </div>
