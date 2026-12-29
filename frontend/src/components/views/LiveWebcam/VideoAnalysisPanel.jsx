@@ -3,8 +3,8 @@ import { VehicleCardGrid, VehicleCardModal } from "./VehicleCards";
 import "./AnalysisPanels.css";
 
 const STEPS = [
-  "Split each second into 24 frames",
-  "YOLOv8 + BoT-SORT tracking",
+  "Sample frames across the clip",
+  "YOLOv8 detection + tracking",
   "Sharpness + weather quality check",
   "Random Forest / decision-tree gate",
   "Restore, OCR and consensus vote",

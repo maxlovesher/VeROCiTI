@@ -31,6 +31,14 @@ database.DB_PATH = os.path.join(_TMP, "traffic.db")
 # Stub the ANPR/Firebase routes: they start camera simulators and model downloads.
 sys.modules["tracking_api"] = types.SimpleNamespace(register_tracking_routes=lambda app: None)
 
+# These tests are about the endpoints, so they go past the sign-in lock with an API key (test_auth.py tests the lock).
+os.environ["VEROCITI_SECRETS_FILE"] = os.path.join(_TMP, "auth_secrets.json")
+os.environ["VEROCITI_API_KEY"] = "test-api-key"
+# Leave this laptop's real board alone: no saved phone address, no Arduino.
+os.environ["LED_BOARD_CONFIG"] = os.path.join(_TMP, "board.json")
+with open(os.environ["LED_BOARD_CONFIG"], "w", encoding="utf-8") as f:
+    f.write('{"port": "off"}')
+
 import server_standalone as srv  # noqa: E402
 from server_standalone import TrafficSim, ContinuousVehicle, AGENT_INTERVAL  # noqa: E402
 
@@ -153,6 +161,7 @@ class TestSimulationDrivesRealController(unittest.TestCase):
 class TestServerEndpoints(unittest.TestCase):
     def setUp(self):
         self.client = srv.app.test_client()
+        self.client.environ_base["HTTP_X_API_KEY"] = os.environ["VEROCITI_API_KEY"]
         self.client.post("/api/control", json={"cmd": "reset"})
         srv.ctrl["paused"] = True
 

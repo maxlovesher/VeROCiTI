@@ -17,7 +17,7 @@ import unittest
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import pcu
-from agent import TrafficAgent
+from agent import MultiAgentCoordinator, TrafficAgent
 
 
 class FakeEngine:
@@ -313,6 +313,34 @@ class TestFairScheduling(unittest.TestCase):
             reason = self._tick(engine, agent)
         self.assertFalse(agent.is_yellow)
         self.assertIn("Maintaining EW-Green", reason)
+
+
+class TestIncidentOnAnyRoad(unittest.TestCase):
+    """A blocked road holds back the green that feeds it, whichever road it is."""
+
+    def setUp(self):
+        self.coord = MultiAgentCoordinator(engine=FakeEngine())
+
+    def priority(self, junction, phase):
+        agent = self.coord.agents[junction]
+        agent.local_obs = {p: {"congestion_score": 1.0} for p in agent.phase_names}
+        return agent.compute_priority(phase, {})
+
+    def test_every_link_between_junctions(self):
+        for road, feeder, phase in (
+            ("road_J3_J2", "J3", "NS"), ("road_J3_J5", "J3", "NS"),
+            ("road_J3_J1", "J3", "EW"), ("road_J3_J4", "J3", "EW"),
+            ("road_J1_J3", "J1", "EW"), ("road_J2_J3", "J2", "NS"),
+            ("road_J4_J3", "J4", "EW"), ("road_J5_J3", "J5", "NS"),
+        ):
+            other = "EW" if phase == "NS" else "NS"
+            clear, clear_other = self.priority(feeder, phase), self.priority(feeder, other)
+            # Reported against the default junction, not the one that feeds the road.
+            self.coord.set_incident("J3", road, "ACCIDENT", True)
+            self.assertLess(self.priority(feeder, phase), clear * 0.2, road)
+            self.assertEqual(self.priority(feeder, other), clear_other, road)
+            self.coord.set_incident("J3", road, "ACCIDENT", False)
+            self.assertEqual(self.priority(feeder, phase), clear, road)
 
 
 if __name__ == "__main__":

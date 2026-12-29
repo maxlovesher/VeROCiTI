@@ -26,6 +26,8 @@ class TrafficAgent:
     # Feature 4: absolute wait ceiling — past this, the starved approach gets
     # green unconditionally, regardless of relative priority or spillback risk.
     STARVATION_HARD_CAP = 55
+    # A phase that feeds a blocked road keeps only this share of its congestion priority.
+    INCIDENT_PENALTY = 0.08
 
     # Feature 9: degradation ladder. Each rung needs strictly less live data
     # than the one before it, so the controller can keep running signal
@@ -339,11 +341,8 @@ class TrafficAgent:
             # Check if an incident is active on any outgoing road for this phase
             incident_penalty = 1.0
             for inc in self.incidents.values():
-                if inc.get("active"):
-                    inc_road = inc.get("road", "")
-                    # If accident is on road_J3_J2 (outgoing North road), penalize NS phase at J3
-                    if "J3_J2" in inc_road and phase_name == "NS" and self.junction_id == "J3":
-                        incident_penalty = 0.08
+                if inc.get("active") and self._feeds(phase_name, inc.get("road", "")):
+                    incident_penalty = self.INCIDENT_PENALTY
 
             neighbor_id = self.outgoing_neighbors.get(phase_name)
             downstream_density = 0.0
@@ -377,6 +376,14 @@ class TrafficAgent:
             priority += 10.0
 
         return round(priority, 3)
+
+    def _feeds(self, phase_name: str, road_id: str) -> bool:
+        """Whether this phase's green sends traffic out onto road_id ("road_J3_J2" leaves J3 for J2)."""
+        parts = road_id.split("_")
+        if len(parts) != 3 or parts[1] != self.junction_id:
+            return False
+        # The road back in from the same neighbour shows which axis the outgoing one is on.
+        return f"road_{parts[2]}_{parts[1]}" in self.incoming_roads.get(phase_name, [])
 
     def _aging(self, red_wait_s: float) -> float:
         """Priority added for time spent waiting on red (fair scheduling)."""
@@ -1096,13 +1103,14 @@ class MultiAgentCoordinator:
                 "type": incident_type,
                 "active": True
             }
-            # Notify the local agent J3 of the incident on road_J3_J2
-            if junction_id in self.agents:
-                self.agents[junction_id].set_incident(road_id, incident_type, True)
+            # Tell the junction it was reported at, and the one whose green feeds the road.
+            feeder = road_id.split("_")[1] if road_id.count("_") == 2 else None
+            for jid in {junction_id, feeder} & set(self.agents):
+                self.agents[jid].set_incident(road_id, incident_type, True)
         else:
             self.active_incidents.pop(road_id, None)
-            if junction_id in self.agents:
-                self.agents[junction_id].set_incident(road_id, incident_type, False)
+            for agent in self.agents.values():
+                agent.set_incident(road_id, incident_type, False)
 
     def reset(self):
         for agent in self.agents.values():

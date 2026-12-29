@@ -585,7 +585,9 @@ backend_sync_urls = [
 def sync_tunnel_to_backends():
     for b_url in backend_sync_urls:
         try:
-            resp = requests.post(b_url, json={"url": tunnel_url}, timeout=3)
+            # The backend only accepts this with its API key: set VEROCITI_API_KEY to the same value in both places.
+            resp = requests.post(b_url, json={"url": tunnel_url}, timeout=3,
+                                 headers={"X-API-Key": os.environ.get("VEROCITI_API_KEY", "")})
             print(f"✅ Synced active GPU tunnel ({tunnel_url}) to {b_url} [Status: {resp.status_code}]")
         except Exception as e:
             pass

@@ -289,7 +289,7 @@ def register_tracking_routes(app):
         limit = int(request.args.get("limit", 30))
         return jsonify(db.get_violations(limit=limit))
 
-    @app.route("/api/clear_db", methods=["GET", "POST"])
+    @app.route("/api/clear_db", methods=["POST"])
     def api_clear_db():
         try:
             db.clear_live_db()

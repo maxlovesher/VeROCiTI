@@ -2,6 +2,8 @@ import urllib.request
 import json
 import time
 
+import _api_key  # noqa: F401  (signs the requests below)
+
 # 1. Start simulation
 req = urllib.request.Request(
     'http://localhost:5000/api/control',

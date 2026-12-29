@@ -13,6 +13,8 @@ if exist "%~dp0frontend\package.json" (
 )
 
 echo [1/3] Building latest production code...
+rem Firebase serves the dashboard without a backend, so this build has no sign-in screen.
+set VITE_STATIC_DEMO=1
 call npm run build
 
 echo.

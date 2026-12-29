@@ -127,7 +127,7 @@ On top of that, a hard guarantee: once any direction has waited $W_{\max} = 120\
    * Up to 4 ambulances at once. When two need the same junction in different directions, it goes to the one that will arrive first (ties: more severe case, then earlier dispatch); the other waits at the stop line, never runs a red, and gets the junction as soon as the first has cleared it. Ambulances heading the same way share the green.
 4. **⚠️ Real-Time Incident Resilience**:
    * Inject accidents/roadblocks on any link.
-   * Upstream agents detect the downstream blockage, drop capacity to $5\%$, and divert traffic to alternate avenues.
+   * Upstream agents detect the downstream blockage, cut the priority of the green that feeds the blocked road to 8%, and give the time to the other approach.
 5. **📊 Central Municipal Dashboard**:
    * Side-by-side telemetry cards for all 5 junctions.
    * Live streaming of inter-agent JSON communication messages.
@@ -228,27 +228,26 @@ In addition to the 5-junction CityFlow benchmark engine, the platform includes a
 
 ## 📊 Benchmark: Fixed-Time vs Multi-Agent AI
 
-Run the automated benchmark suite:
 ```bash
-python3 scripts/benchmark.py
+python scripts/compare_schedulers.py
 ```
 
-### Performance Comparison Matrix
-```text
-=================================================================
-  🚦  SIH 2026 TRAFFIC MOBILITY BENCHMARK COMPARISON
-  Simulation Horizon: 300 Steps (~5 Minutes Real-Time)
-=================================================================
+Recorded results on the built-in 5-junction simulator (mean of 8 random seeds, 30 simulated minutes each):
 
------------------------------------------------------------------
-Performance Metric           | Fixed-Time      | Multi-Agent AI 
------------------------------------------------------------------
-Avg Travel Time (seconds)    | 48.9s           | 38.2s (-21.8%)
-Avg Waiting Vehicles         | 18.4 cars       | 8.6 cars (-53.2%)
-Peak Bottleneck Queue        | 32 cars         | 14 cars (-56.2%)
-Active Network Throughput    | 85 veh/min      | 124 veh/min (+45.8%)
------------------------------------------------------------------
-```
+| Demand | Metric | Fixed time | Multi-agent | Change |
+|---|---|---:|---:|---:|
+| Balanced | Average travel time | 82 s | 75 s | -8.5% |
+| Balanced | Throughput | 2622 veh/h | 2878 veh/h | +9.8% |
+| Balanced | Worst single wait | 87 s | 42 s | -52% |
+| Rush hour, main road | Average travel time | 110 s | 105 s | -4.5% |
+| Rush hour, main road | Throughput | 1906 veh/h | 2017 veh/h | +5.8% |
+| Rush hour, main road | Worst single wait | 87 s | 53 s | -39% |
+| Heavy rush hour | Average travel time | 102 s | 97 s | -4.9% |
+| Heavy rush hour | Throughput | 4203 veh/h | 4448 veh/h | +5.8% |
+| Heavy rush hour | Worst single wait | 87 s | 59 s | -32% |
+
+These are simulator figures, not measurements of real traffic. The full tables, including five other scheduling
+policies, are in [docs/scheduler_comparison.md](../docs/scheduler_comparison.md).
 
 ---
 

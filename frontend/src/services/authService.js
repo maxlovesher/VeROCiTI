@@ -1,11 +1,10 @@
-// VeROCiTI Team Authentication & Role-Based Access Control
+// VeROCiTI team sign-in. The backend checks the password and holds the session in an HttpOnly cookie, which the
+// browser sends with every request by itself; nothing about the session is kept in page storage.
 
-const AUTH_STORAGE_KEY = "verociti_auth_session";
+// A frontend-only deployment (deploy-firebase.bat) has no backend, so there is no data to protect or session to hold.
+const STATIC_DEMO = import.meta.env.VITE_STATIC_DEMO === "1";
+const STATIC_USER = { email: "", name: "Demo Operator", role: "System Operator" };
 
-/**
- * Sign in. Credentials are verified by the backend (POST /api/auth/login); the browser only keeps the
- * signed-in user's profile so the UI can show who is logged in.
- */
 export async function login(email, password) {
   try {
     const res = await fetch("/api/auth/login", {
@@ -14,10 +13,7 @@ export async function login(email, password) {
       body: JSON.stringify({ email, password }),
     });
     const data = await res.json();
-    if (data.success) {
-      localStorage.setItem(AUTH_STORAGE_KEY, JSON.stringify(data.user));
-      return { success: true, user: data.user };
-    }
+    if (data.success) return { success: true, user: data.user };
     return { success: false, error: data.error || "Access Denied: Unrecognized email or incorrect security passcode." };
   } catch {
     return { success: false, error: "Cannot reach the sign-in service. Is the backend running?" };
@@ -25,28 +21,23 @@ export async function login(email, password) {
 }
 
 /**
- * Retrieve current logged in user session
+ * { user, demo }: who is signed in (user is null when nobody is), plus the public demo account when no team
+ * accounts are set up. Returns null when the backend can't be reached.
  */
-export function getCurrentUser() {
+export async function fetchSession() {
+  if (STATIC_DEMO) return { user: STATIC_USER };
   try {
-    const raw = localStorage.getItem(AUTH_STORAGE_KEY);
-    if (!raw) return null;
-    return JSON.parse(raw);
+    const res = await fetch("/api/auth/session");
+    return res.ok ? await res.json() : null;
   } catch {
     return null;
   }
 }
 
-/**
- * Clear session and sign out
- */
-export function logout() {
-  localStorage.removeItem(AUTH_STORAGE_KEY);
-}
-
-/**
- * Check if current browser has active authorized session
- */
-export function isAuthenticated() {
-  return !!getCurrentUser();
+export async function logout() {
+  try {
+    await fetch("/api/auth/logout", { method: "POST" });
+  } catch {
+    // Backend is down: there is nothing to sign out of until it is back.
+  }
 }

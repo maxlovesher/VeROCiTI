@@ -13,6 +13,7 @@ import cityflow
 from flask import Flask, jsonify, request, send_from_directory
 
 from agent import MultiAgentCoordinator
+from auth_api import register_auth_routes
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 STATIC_DIR = os.path.join(BASE_DIR, "static")
@@ -20,12 +21,8 @@ STATIC_DIR = os.path.join(BASE_DIR, "static")
 app = Flask(__name__, static_folder=STATIC_DIR)
 app.config["JSON_SORT_KEYS"] = False
 
-@app.after_request
-def add_cors_headers(response):
-    response.headers["Access-Control-Allow-Origin"] = "*"
-    response.headers["Access-Control-Allow-Headers"] = "Content-Type"
-    response.headers["Access-Control-Allow-Methods"] = "GET, POST, OPTIONS"
-    return response
+# Sign-in, and the lock on every /api/ route
+register_auth_routes(app)
 
 # Control flags
 ctrl = {

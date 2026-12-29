@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { login } from '../../../services/authService';
+import React, { useEffect, useState } from 'react';
+import { fetchSession, login } from '../../../services/authService';
 import './LoginScreen.css';
 
 export default function LoginScreen({ onLoginSuccess }) {
@@ -8,20 +8,28 @@ export default function LoginScreen({ onLoginSuccess }) {
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState('');
   const [isLoading, setIsLoading] = useState(false);
-  const [showDemoDrawer, setShowDemoDrawer] = useState(false);
+  const [demo, setDemo] = useState(null); // offered by the backend only when no team accounts are set up
 
-  async function handleSubmit(e) {
+  useEffect(() => {
+    let alive = true;
+    fetchSession().then((session) => { if (alive) setDemo(session?.demo || null); });
+    return () => { alive = false; };
+  }, []);
+
+  function handleSubmit(e) {
     e.preventDefault();
-    setError('');
-
     if (!email.trim() || !password.trim()) {
       setError('Please provide both authorized email and security passcode.');
       return;
     }
+    signIn(email, password);
+  }
 
+  async function signIn(withEmail, withPassword) {
+    setError('');
     setIsLoading(true);
 
-    const res = await login(email, password);
+    const res = await login(withEmail, withPassword);
     setIsLoading(false);
 
     if (res.success) {
@@ -115,7 +123,7 @@ export default function LoginScreen({ onLoginSuccess }) {
             {isLoading ? (
               <>
                 <i className="fas fa-circle-notch fa-spin" />
-                <span>Verifying Biometric & Cryptographic Access...</span>
+                <span>Signing in...</span>
               </>
             ) : (
               <>
@@ -124,10 +132,17 @@ export default function LoginScreen({ onLoginSuccess }) {
               </>
             )}
           </button>
+          {demo && (
+            <button type="button" className="login-drawer-toggle" disabled={isLoading}
+              onClick={() => signIn(demo.email, demo.password)}>
+              <i className="fas fa-play" />
+              <span>Use the demo account</span>
+            </button>
+          )}
         </form>
 
         <div className="login-sub-footer">
-          <span>End-to-End Cryptographic Security • KIIT Smart India Hackathon Team</span>
+          <span>KIIT Smart India Hackathon Team</span>
         </div>
       </div>
     </div>
